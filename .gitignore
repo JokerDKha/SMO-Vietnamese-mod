@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+out/
+# game files are distributed only through Releases
+*.szs
+*.msbt
+*.bffnt
