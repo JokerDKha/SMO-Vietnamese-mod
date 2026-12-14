@@ -91,14 +91,13 @@ python build_release.py <thư_mục_msbt_sw1> <FontData_sw1_viet.szs> <romfs_sw2
 
 Bản Switch 2 Edition vẽ một số chữ (màn hình bản đồ…) bằng font có sẵn trong máy, qua
 `nn::pl::GetBuiltInFontData`; font này không có chữ tiếng Việt. Gói kaiHEN kèm module
-`exefs/subsdk9` (mã nguồn trong `exefs_mod/`):
+`exefs/subsdk9` (có trong file zip ở mục Releases):
 
 - Khi game khởi động, module đổi con trỏ GOT của `GetBuiltInFontData` trong `main` sang hàm của nó,
   không sửa code game.
 - Font Standard được thay bằng `SMO_VI_Scalable.ttf` (M PLUS 1, độ đậm 500, giấy phép SIL OFL 1.1,
-  xem `OFL-MPLUS1.txt`); font Standard gốc được đặt vào ô dự phòng cuối cùng.
+  xem `OFL-MPLUS1.txt` trong gói); font Standard gốc được đặt vào ô dự phòng cuối cùng.
 - Chỉ áp dụng cho `main` có build id `dfc5bb2d13bddab19e37f703dc40dff8`. Với phiên bản khác,
   module tự kiểm tra và không làm gì cả.
 
-Dựng lại: `sh exefs_mod/build.sh` (cần clang, ld.lld, python3 + lz4 + pyelftools).
-Kiểm tra trong giả lập: `exefs_mod/test/emu_test.py` (cần unicorn và file `main` của bạn).
+Khi build lại gói, truyền thư mục chứa `subsdk9` và `OFL-MPLUS1.txt` làm tham số thứ 5 của `build_release.py`.
