@@ -12,6 +12,20 @@ Tải file zip ở mục **[Releases](../../releases)**.
 > **Switch 2 Edition – đã sửa lỗi mất font gốc.** Chữ dùng font có sẵn của máy (màn hình bản đồ…) giờ hiển thị đủ tiếng Việt.
 > **Không cần chép thư mục mod font gốc riêng nữa**: mọi thứ nằm trong `exefs` và `romfs` của gói kaiHEN. Nếu trước đây bạn đã chép thư mục đó, có thể xoá đi.
 
+## Hình ảnh
+
+<p align="center">
+  <img src="screenshots/splash.jpg" width="49%" alt="Màn hình mở đầu">
+  <img src="screenshots/title-menu.jpg" width="49%" alt="Menu chính tiếng Việt">
+</p>
+
+Màn hình bản đồ trên Switch 2 Edition, chữ dùng font hệ thống đã có tiếng Việt nhờ `exefs/subsdk9`:
+
+<p align="center">
+  <img src="screenshots/map-system-font-1.jpg" width="49%" alt="Bản đồ Bonneton – Cây cầu ngoạn mục">
+  <img src="screenshots/map-system-font-2.jpg" width="49%" alt="Bản đồ Bonneton – chú thích bản đồ">
+</p>
+
 ## Cài đặt
 
 ### Switch 1 – Atmosphère
