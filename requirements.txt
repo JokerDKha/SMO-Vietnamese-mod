@@ -1,3 +1,4 @@
 oead
 numpy
 opencv-python-headless
+pyvi

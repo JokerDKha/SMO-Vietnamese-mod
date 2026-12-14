@@ -24,6 +24,10 @@ Tải file zip ở mục **[Releases](../../releases)**.
 
 > kaiHEN dùng chương trình ID của game trên Switch 2 (tiền tố `01` đổi thành `04`, 3 chữ số cuối đặt `000`). Bố cục thư mục giống Atmosphère.
 
+## Sửa lỗi văn bản (cả hai bản)
+- **Ngắt dòng theo văn phong tiếng Việt:** không ngắt giữa từ ghép ("biểu diễn", "năng lượng"…) hay thuật ngữ game ("Mặt trăng năng lượng", tên in màu); không để trợ từ ("nhé!", "đâu.") hay dấu câu rơi xuống đầu dòng; không để một chữ đứng trơ trọi; ưu tiên ngắt sau dấu câu và trước liên từ. Số dòng mỗi khung thoại giữ nguyên, độ rộng dòng đo bằng font thật.
+- **Sửa thẻ điều khiển bị hỏng** từ bản dịch cũ: thẻ màu nuốt mất chữ, tên biến trong thẻ bị dịch nhầm ("Moon" → "Mặt "), thẻ kết thúc câu bị cắt dở hoặc mất, ký tự rác U+FFFF, khoảng trắng thừa/thiếu.
+
 ## Nội dung bản Switch 2 Edition
 - Toàn bộ bản dịch của bản Switch 1 được port sang: 4.853 dòng trong `SystemMessage`, `StageMessage` và `LayoutMessage`. Cấu trúc label của hai bản trùng khớp 100%.
 - Dịch thêm `AdditionalMessage`, phần chỉ có trên Switch 2 (GameShare, chơi hai người, đổi nhân vật).
@@ -39,24 +43,24 @@ Cần Python 3.9+:
 ```bash
 pip install -r requirements.txt
 cd tools
-
-# 1. Port văn bản: MSBT Việt hóa (Switch 1) -> MessageData của Switch 2 Edition
-python port_text.py <thư_mục_msbt_sw1> <romfs_sw2>/LocalizedData/USen/MessageData out/MessageData
-
-# 2. Dựng font Việt theo định dạng Switch 2
-python build_fonts.py <FontData_sw1_viet.szs> <romfs_sw2>/LocalizedData/USen/LayoutData/FontData.szs out/MessageData out/FontData.szs
+python build_release.py <thư_mục_msbt_sw1> <FontData_sw1_viet.szs> <romfs_sw2>/LocalizedData/USen out
 ```
 
-`<thư_mục_msbt_sw1>` chứa các thư mục `SystemMessage/`, `StageMessage/`, `LayoutMessage/` với file `.msbt` đã dịch. Các file game gốc lấy từ bản dump của chính bạn.
+- `<thư_mục_msbt_sw1>`: các thư mục `SystemMessage/`, `StageMessage/`, `LayoutMessage/` chứa file `.msbt` đã dịch.
+- Các file game gốc lấy từ bản dump của chính bạn.
+- Lệnh tạo hai file zip trong `out/` và file `line_breaks_report.md` liệt kê mọi câu được ngắt dòng lại (trước/sau).
 
 | File | Chức năng |
 |---|---|
-| `tools/msbt.py` | Đọc/ghi MSBT (LBL1/TXT2…) |
-| `tools/ffnt.py` | Đọc/ghi BFFNT + texture BNTX (BC4, block-linear swizzle) |
-| `tools/sarc_repack.py` | Đóng gói lại SARC/Yaz0, giữ thứ tự file, hash và alignment gốc |
+| `tools/build_release.py` | Dựng cả hai gói phát hành |
+| `tools/fix_vi_text.py` | Sửa thẻ hỏng + ngắt dòng tiếng Việt |
+| `tools/vi_fixes.py` | Các câu sửa tay (thẻ bị hỏng nặng) |
 | `tools/port_text.py` | Port bản dịch Switch 1 sang Switch 2 Edition |
 | `tools/build_fonts.py` | Dựng font Việt theo định dạng Switch 2 |
 | `tools/additional_vi.py` | Bản dịch `AdditionalMessage` (chỉ có trên Switch 2) |
+| `tools/msbt.py` | Đọc/ghi MSBT |
+| `tools/ffnt.py` | Đọc/ghi BFFNT + texture BNTX (BC4, block-linear swizzle) |
+| `tools/sarc_repack.py` | Đóng gói lại SARC/Yaz0, giữ thứ tự file, hash và alignment gốc |
 
 ## Lưu ý
 - Đây là mod của người hâm mộ, không liên quan tới Nintendo. Super Mario Odyssey là tài sản của Nintendo.
