@@ -5,9 +5,12 @@ Mod Việt hóa **Super Mario Odyssey** dạng LayeredFS, có hai bản:
 | Bản | Dành cho | Thư mục trên thẻ SD |
 |---|---|---|
 | **Switch 1** | Atmosphère | `atmosphere/contents/0100000000010000/romfs/` |
-| **Switch 2 Edition** | kaiHEN (LayeredFS) | `kaihen/contents/0400000000010000/romfs/` |
+| **Switch 2 Edition** | kaiHEN (LayeredFS) | `kaihen/contents/0400000000010000/romfs/` + `exefs/` |
 
 Tải file zip ở mục **[Releases](../../releases)**.
+
+> **Switch 2 Edition – đã sửa lỗi mất font gốc.** Chữ dùng font có sẵn của máy (màn hình bản đồ…) giờ hiển thị đủ tiếng Việt.
+> **Không cần chép thư mục mod font gốc riêng nữa**: mọi thứ nằm trong `exefs` và `romfs` của gói kaiHEN. Nếu trước đây bạn đã chép thư mục đó, có thể xoá đi.
 
 ## Cài đặt
 
@@ -18,7 +21,7 @@ Tải file zip ở mục **[Releases](../../releases)**.
 
 ### Switch 2 Edition – kaiHEN
 1. Tải `SMO-Vietnamese-Switch2-kaiHEN.zip`.
-2. Giải nén vào **gốc thẻ SD** (thư mục `kaihen` sẽ được gộp).
+2. Giải nén vào **gốc thẻ SD** (thư mục `kaihen` sẽ được gộp). Gói gồm `romfs/` (bản dịch + font game) và `exefs/subsdk9` (font hệ thống tiếng Việt), không cần thêm thư mục nào khác.
 3. Đặt ngôn ngữ máy/game là **English (US)**.
 4. Nếu mod không ăn, mở game một lần rồi xem `sdmc:/kaihen/layeredfs/status.txt`. File đó ghi đúng thư mục ID mà kaiHEN dùng cho game. Nếu khác `0400000000010000`, đổi tên thư mục cho khớp.
 
@@ -35,6 +38,7 @@ Tải file zip ở mục **[Releases](../../releases)**.
   - Font Việt của bản Switch 1 dùng BNTX bản 4.1.0 với cờ BRTI = 9 và chứa hơn 2.000 ký tự thừa. Bản Switch 2 không nhận được font này.
   - `HeadFont72`, `MessageFont38` và `TitleFont60` được dựng lại trên header gốc của Switch 2 (BNTX 4.0.0, cờ 1). Glyph lấy từ font Việt bản Switch 1, chỉ giữ các ký tự cần dùng, cộng toàn bộ ký tự font gốc có sẵn.
   - Các font khác giữ nguyên bản gốc.
+- **Font hệ thống (bản đồ):** sửa lỗi mất font gốc bằng module `exefs/subsdk9`, xem mục *Font hệ thống* bên dưới.
 
 ## Build lại từ mã nguồn
 
