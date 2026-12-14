@@ -54,6 +54,9 @@ python build_release.py <thư_mục_msbt_sw1> <FontData_sw1_viet.szs> <romfs_sw2
 |---|---|
 | `tools/build_release.py` | Dựng cả hai gói phát hành |
 | `tools/fix_vi_text.py` | Sửa thẻ hỏng + ngắt dòng tiếng Việt |
+| `tools/vi_linebreaks.txt` | Ngắt dòng đã duyệt tay theo ngữ nghĩa (451 câu thoại) |
+| `tools/apply_linebreaks.py` | Áp `vi_linebreaks.txt`, chỉ cho phép đổi chỗ xuống dòng |
+| `tools/layout_io.py` | Dạng văn bản để sửa ngắt dòng bằng tay |
 | `tools/vi_fixes.py` | Các câu sửa tay (thẻ bị hỏng nặng) |
 | `tools/port_text.py` | Port bản dịch Switch 1 sang Switch 2 Edition |
 | `tools/build_fonts.py` | Dựng font Việt theo định dạng Switch 2 |

@@ -1,0 +1,2991 @@
+# Hand-checked Vietnamese line breaks (semantic breaking). Applied by apply_linebreaks.py.
+# Only line breaks differ from the translation; text and tags are verified unchanged.
+
+@@ SystemMessage/AchievementHint.msbt|MiniGame_FigureWalker
+Có số điểm đạt từ
+Trò đi theo Koopa
+
+@@ SystemMessage/AchievementHint.msbt|Shine_CollectBgm
+Chơi nhạc
+mà Toad muốn nghe.
+
+@@ SystemMessage/AchievementMessage.msbt|First_00
+{a}Chào bạn, Mario! Xem ra bạn lại
+trong một chuyến phiêu lưu khác rồi! Tuyệt ha!
+===
+{a}Hy vọng bạn không phiền,
+nhưng tôi vừa du ngoạn thế giới
+vừa theo dõi các thành tích của bạn đấy.
+===
+{a}Tôi cũng có {i} Mặt trăng năng lượng
+để tặng làm phần thưởng nữa!
+===
+{a}Ồ, mà này! Cậu đã hoàn thành
+{c}{v}{/c} rồi.
+Chúc mừng nha!
+
+@@ SystemMessage/AchievementMessage.msbt|NothingBalloon
+{a}Hy vọng bạn hoàn thành được
+những ước mơ của mình!
+
+@@ SystemMessage/AchievementMessage.msbt|OpenMoonListFirst
+{a}Bạn cũng có thể thấy
+tên của các {i} Mặt trăng năng lượng
+mà bạn sẽ nhận được từ các thành tích!
+===
+{a}Tôi sẽ cho thêm manh mối
+vào danh sách Mặt trăng năng lượng,
+bạn có thể xem bằng cách mở {c}bản đồ {/c}với {i} and pressing {i}.
+
+@@ SystemMessage/AchievementMessage.msbt|OpenMoonListFirstAfter
+{a}Trên danh sách Mặt trăng năng lượng
+bạn có thể kiểm tra
+các {i} Mặt trăng năng lượng đã lấy được.
+===
+{a}Bạn biết đó, vào lúc cần tới!
+
+@@ SystemMessage/AchievementMessage.msbt|OpenMoonListFirstAfterByeBye
+{a}Chà, tôi sẽ ở ngay đây
+khi bạn muốn đạt vài thành tích nhé!
+
+@@ SystemMessage/AchievementMessage.msbt|WaitNothing
+{a}Chào đằng đó nhé, Mario!
+Đã nhìn những thứ bạn đạt được chưa?
+Xem ra...{a} không có gì mới cả.
+===
+{a}Chớ có lo!
+Bạn có đang dùng Danh sách Mặt trăng năng lượng khôngt?
+Có vài manh mối nho nhỏ ở trỏng đó.
+
+@@ SystemMessage/AchievementMessage.msbt|WaitNothingAfter
+{a}Chớ bỏ cuộc!
+Bạn có thể gặt hái được bất kì thứ gì mà!
+
+@@ SystemMessage/AchievementMessage.msbt|Wait_00
+{a}Chúc mừng bạn, Mario!
+Bạn đã đạt được thành tích mới!
+===
+{a}Thành tích mới của bạn là
+{c}{v}{/c}!
+===
+Tôi biết là bạn sẽ làm được mà!
+{a}Hãy nhận lấy một {i} Mặt trăng năng lượng nè—
+vì bạn xứng đáng!
+
+@@ SystemMessage/AmiiboNpc.msbt|Search_1
+Đằng đó ơi
+===
+Xem nào... Tôi đã phái ai đi tìm
+manh mối {i} Mặt trăng năng lượng cho bạn nhỉ?
+Ồ phải rồi— là amiibo {c}{v}{/c} .
+
+@@ SystemMessage/AmiiboNpc.msbt|Talk00
+Này, bạn có amiibo không?
+===
+Nếu có thì hãy để họ làm việc đi!
+Họ giỏi tìm kiếm
+manh mối {i} Mặt trăng năng lượng lắm.
+===
+Còn nữa!
+Tuỳ vào amiibo bạn dùng, mà bạn có thể
+mở khoá được thêm trang phục nữa!
+
+@@ SystemMessage/AmiiboNpc.msbt|Talk03
+Amiibo {c}{v} {/c}của bạn
+vẫn chưa tìm xong.
+===
+Trở lại sau nhé.
+
+@@ SystemMessage/AmiiboNpc.msbt|Talk04
+Nếu muốn dùng amiibo,
+thì bạn cứ cho tôi biết nhé, bồ tèo.
+
+@@ SystemMessage/AmiiboNpc.msbt|Talk07
+Nếu gặp trở ngại gì ở ngoải,
+bạn có thể dùng amiibo trong lúc nhấn {i}.
+===
+Không hứa là sẽ có phép màu gì đâu
+nhưng đảm bảo bạn sẽ được thưởng chút đỉnh.
+
+@@ SystemMessage/AmiiboNpc.msbt|Talk08
+Được rồi. Tôi đã gửi quần áo vào tủ của bạn.{a}
+Bạn có thể thay đồ sau,
+ở trên tàu {i} Odyssey.
+
+@@ SystemMessage/AmiiboNpc.msbt|Talk10
+Lúc này chẳng có manh mối {i} Mặt trăng năng lượng gì xất,
+bồ tèo ạt. Bạn vẫn muốn dùng amiibo chứ?
+
+@@ SystemMessage/BossCapMessage.msbt|BossKnuckle_Hint
+{a}Thử ném tớ
+vào cái tay đó xem!
+
+@@ SystemMessage/BossMessage.msbt|BreedaLv1_BattleStart_00
+{a}Gì đây?!{a} Ngươi nói ngươi cần sửa cái thuyền {i} vớ vẩn đó hả?!
+===
+{a}Ta sẽ không bao giờ buông tay
+khỏi {i} Mặt trăng năng lượng quý giá đâu!
+===
+{a}Nghe như có kẻ muốn trở thành thức ăn
+cho các Chain Chomp đáng yêu của ta nhỉ!
+
+@@ SystemMessage/BossMessage.msbt|BreedaLv2_BattleStart_00
+{a}Hừmm!{a} Còn nhớ ta không nào?
+{a}Ngươi đã thô lỗ cực kỳ với ta
+ở Vương quốc thác nước đấy!
+===
+{a}Thật ra, ngươi đã thất lễ với tất cả
+{i} {i} {i} {i} Broodals yêu dấu của ta!
+Đó là vì sao mà bọn ta ở đây!
+===
+{a}Giờ thì...{a}Ta tin là tới giờ ăn
+cho các Chain Chomp siêu mạnh siêu mới
+của ta rồi!
+
+@@ SystemMessage/BossMessage.msbt|KoopaLv1_00
+{a}{a}Mario! Ta không có thời gian cho ngươi đâu.
+===
+{a}Ta bận lên kế hoạch cho lễ cưới của ta rồi!
+{a}{a}Ngươi không biết nó căng thẳng tới cỡ nào sao?!
+
+@@ SystemMessage/BossMessage.msbt|KoopaLv2_DemoBattleStart_02_Classic
+{a}Với lại, bộ trang phục đó nhìn quen quen vậy,
+nhưng ta không nhớ nổit...{a} {a}Cũng chả quan trọng
+vì người CÓ ĐƯỢC MỜI ĐÂU!
+
+@@ SystemMessage/BossMessage.msbt|KoopaLv2_DemoBattleStart_02_Invisible
+{a}Hở? {a}{a}Ngươi đi đâu đó?{a}
+{a}Cũng chả phải quan trọng gì,
+vì ngươi CÓ ĐƯỢC MỜI ĐÂU!
+
+@@ SystemMessage/BossMessage.msbt|KoopaLv2_DemoBattleStart_02_Koopa
+{a}Với lại, ta phải nói là, áo đẹp đó! Sang hén!{a}
+{a}Nhưng chả quan trọng
+vì ngươi CÓ ĐƯỢC MỜI ĐÂU!
+
+@@ SystemMessage/BossMessage.msbt|KoopaLv2_DemoBattleStart_02_Peach
+{a}Với lại, trông ngươi bảnh đó! Bộ đồ đẹp hén{a}
+{a}Nhưng chả quan trọng,
+vì ngươi CÓ ĐƯỢC MỜI ĐÂU!
+
+@@ SystemMessage/BossMessage.msbt|KoopaLv2_DemoBattleStart_02_Sports
+{a}Với lại, cái kiểu phong cách thể thao gì kia?{a}
+{a}Chả quan trọng,
+vì ngươi CÓ ĐƯỢC MỜI ĐÂU!
+
+@@ SystemMessage/BossMessage.msbt|KoopaLv2_DemoBattleStart_02_Wild
+{a}Mả này, lịch sử bộ đồ đó là sao vậy?{a}
+{a}Chả quan trọng,
+vì ngươi CÓ ĐƯỢC MỜI ĐÂU!
+
+@@ SystemMessage/CapMessage.msbt|AlreadyVisitStage_ExistShine_ExistCollectCoin
+{a}Tớ nhớ nơi này!
+===
+{a}Tớ cá là vẫn còn một hay hai {i} Mặt trăng năng lượng
+ở đây đó...
+===
+{a}Ồ!
+Và có lẽ là vài {i} xu nữa!
+
+@@ SystemMessage/CapMessage.msbt|AlreadyVisitStage_ExistShine_ExistCollectCoin_NoCap
+{a}{a}Tớ nhớ chỗ này!
+===
+{a}Tớ cá là vẫn còn một hay hai {i} Mặt trăng năng lượng
+ở đây...
+===
+{a}Ồ!
+Và có lẽ là vài {i} xu nữa!{a}
+
+@@ SystemMessage/CapMessage.msbt|AlreadyVisitStage_NoShine_NoCap
+{a}{a}Không có vẻ như là còn
+bất kỳ thứ gì để làm
+ở đây nữa nhỉ...{a}
+
+@@ SystemMessage/CapMessage.msbt|CorkNearFirst
+{a}Bất kỳ kẻ nào đã bịt chặt mấy đài nước kia
+rõ ràng là không đùa đâu.
+
+@@ SystemMessage/CapMessage.msbt|FukankunZoomKoopaShipMoonWorld
+{a}Chúng ta cuối cùng
+cũng sẽ hoàn thành việc này rồi!
+
+@@ SystemMessage/CapMessage.msbt|GrowFlowerPotAfterImplant
+{a}Ta hãy trở lại sau
+và xem nó phát triển thế nào!
+
+@@ SystemMessage/CapMessage.msbt|GrowFlowerPotAfterImplantWater
+{a}Có lẽ nó sẽ mọc nhanh hơn
+nếu ta tưới nước chăng?
+
+@@ SystemMessage/CapMessage.msbt|MoonGetSpecial1
+{a}Chúng ta đã tìm thấy {v} {i} Mặt trăng năng lượng!
+===
+{a}Giờ thì chúng ta có thể đến
+Mảng tối của mặt trăng rồi!
+
+@@ SystemMessage/CapMessage.msbt|MoonInfo_Common_GreaterEqual
+{a}Tuyệt cú mèo! Xem ra chúng ta
+đã thu thập đủ {i} Mặt trăng năng lượng rồi.
+===
+{a}Giờ ta có thể đến vương quốc tiếp theo!
+
+@@ SystemMessage/CapMessage.msbt|MoonRockLookFirstMoonWorld
+{a}Có rất nhiều năng lượng
+trong hòn đá này—
+tớ có thể cảm nhận được.
+
+@@ SystemMessage/CapMessage.msbt|MoonRockLookLongTime
+{a}Hòn đá này nhất định là đặc biệt thật đấy,
+nhưng không có vẻ như là làm được gì hết...
+
+@@ SystemMessage/CapMessage.msbt|MoonRockLookMoonWorld
+{a}Chẳng phải chúng ta có thấy
+vài hòn đá như thế này
+ở dưới hành tinh sao?
+
+@@ SystemMessage/CapMessage.msbt|PlayerLife1
+{a}Nếu bạn dừng lại nghỉ ngơi,
+sức của bạn sẽ được phục hồi lại!
+Thử xem
+
+@@ SystemMessage/CapMessage.msbt|StageMapCheckpointWarpExplain
+{a}Cậu có thể chọn {i} Cờ đánh dấu
+mình đã kích hoạt
+{a}rồi nhấn {i} để bay thẳng tới đó luôn!
+
+@@ SystemMessage/CapMessage.msbt|TreasureBoxSequentialHint
+{a}Chúng ta cần phải mở chúng
+theo một thứ tự nhất định chăng?
+
+@@ SystemMessage/CapMessage.msbt|WorldWarpLookFirst
+{a}Tớ có thể thấy thứ gì đó
+ở phía bên kia khung tranh này!
+
+@@ SystemMessage/CapMessage.msbt|YukimaruTutorial
+{a}Tớ nghĩ chúng ta đang
+trong một cuộc đua thật sự đấy!
+
+@@ SystemMessage/EventFlowMessage.msbt|CollectBgmNpc_ConfirmRetry
+{a}Nếu bạn có thêm bản nhạc nào khác,
+thì có thể chơi cho tôi nghe chứ?
+
+@@ SystemMessage/FigureWalkingNpc.msbt|FigureWalkingNpc_FigureWalkingNpc_5
+{a}Luật lệ dễ như ăn bánh thôi:
+Chỉ cần đi bộ theo mũi tên trên đất là được.
+===
+{a}Nhưng vầy mới vui nè...
+Các mũi tên sẽ biến mất sau một lúc!
+
+@@ SystemMessage/FukuwaraiMessage.msbt|Explain
+{a}Để tôi giải thích cách chơi Ghép tranh nha...
+===
+{a}Thấy gương mặt nhân vật ngay đây không?
+Nhìn kỹ đi,
+vì bạn sẽ phải ghép lại cho đúng đấy!
+===
+{a}Lấy nét mặt bằng nón của bạn,
+rồi xoay, di chuyển, xếp chúng lại!
+
+@@ SystemMessage/FukuwaraiMessage.msbt|ResultFailed
+{a}Không may thay, tôi không thể trao thưởng cho bạn được—
+xin lỗi nhé.
+Dù trông bạn có vẻ đã vui lắm!
+===
+{a}Quay lại và thử sức lần sau nữa nhé!
+
+@@ SystemMessage/Home.msbt|Home_Home_FirstPayNotEnough
+{a}Hở... Không xảy ra gì hết ư?
+{i} Mặt trăng năng lượng đó hẳn đã không
+cung cấp đủ năng lượng cho con tàu...
+===
+{a}Không biết có tìm được thêm quanh đây không.
+
+@@ SystemMessage/Home.msbt|Home_Home_InformPeachCastleCap
+{a}{a}WChúng ta đã thu thập được... xem nào...
+{a}999 {a}{i}Mặt trăng sức mặt!{a}
+{a}{a}Wow! Tuyệt vời lắm luôn!{a}
+===
+{a}{a}Ồ, sẵn nhắc thì mới nhớ!
+Có một bất ngờ đang chờ đợi đấy!{a}{a}
+{a}{a}Ta hãy đến {a}Lâu đài của Peach đi.
+
+@@ SystemMessage/Home.msbt|Home_Home_SelectGoOtherWorld_Moon
+{a}{a}{a}{a}Sao vậy?
+Cần làm gì ở vương quốc khác sao?
+
+@@ SystemMessage/ItemCap.msbt|Mario64_Explain
+Một phiên bản hình khối
+của chiếc nón kinh điển.
+
+@@ SystemMessage/ItemCap.msbt|MarioArmor_Explain
+Samurai đội mũ giáp
+vừa hữu ích VỪA đẹp.
+
+@@ SystemMessage/ItemCap.msbt|MarioBatter_Explain
+Nón đánh bóng chày
+cho người thuận tay phải, màu đỏ tươi.
+
+@@ SystemMessage/ItemCap.msbt|MarioClown_Explain
+Hoàn hảo để té dập mông,
+chạy xe bé tí và lãng phí một ổ bánh ngon.
+
+@@ SystemMessage/ItemCap.msbt|MarioDoctor_Explain
+Nón đợi bởi vị bác sĩ nổi danh
+với những toa thuốc đầy màu sắc sặc sỡ.
+
+@@ SystemMessage/ItemCap.msbt|MarioHariet_Explain
+Chiếc nón không nên đội
+cho đến khi đã kiểm tra kỹ chất nổ trên đó.
+
+@@ SystemMessage/ItemCap.msbt|MarioKoopa_Explain
+Một bản sao của chiếc nón độc đáo
+mà Bowser làm đặc biệt cho ngày trọng đại.
+
+@@ SystemMessage/ItemCap.msbt|MarioRango_Explain
+Bản sao gần như hoàn hảo với nón của Rango
+ngoại trừ mấy lưỡi cưa siêu ngầu
+và khả năng bật nhảy. Hic...
+
+@@ SystemMessage/ItemCap.msbt|MarioScientist_Explain
+Một chiếc nón lạ lùng
+toả ra thần thái nhà khoa học.
+
+@@ SystemMessage/ItemCap.msbt|MarioSpewart_Explain
+Chiếc nón mà bạn nên giặt kỹ
+trước khi đội, vì sở thích của... Spewart đó mà.
+
+@@ SystemMessage/ItemCap.msbt|MarioSwimwear_Explain
+Thời trang đến mức
+lên bờ cũng đeo luôn.
+
+@@ SystemMessage/ItemCap.msbt|MarioTailCoat_Explain
+Chiếc nón cổ điển này là vật phẩm
+bán chạy nhất tiệm Nón Điên Rồ ở Bonneton.
+
+@@ SystemMessage/ItemCap.msbt|MarioTopper_Explain
+Chiếc nón đòi hỏi được chồng lên
+những bản sao của chính nó
+và xoay lung tung một cách nguy hiểm.
+
+@@ SystemMessage/ItemCloth.msbt|Mario64Metal_Explain
+Khi bạn muốn quấn mình trong hoài niềm,
+bọc thêm miếng vỏ nhôm nữa.
+
+@@ SystemMessage/ItemCloth.msbt|Mario64_Explain
+Khi bạn chỉ muốn
+quấn mình trong hoài niệm.
+
+@@ SystemMessage/ItemCloth.msbt|MarioArmorWestern_Explain
+Tôn trọng truyền thống đích thực
+là mặc bộ này đi cứu công chúa
+khỏi quái vật phun lửa.
+
+@@ SystemMessage/ItemCloth.msbt|MarioArmor_Explain
+Các samurai cơ bản là
+tác phẩm nghệ thuật biết đi mà.
+
+@@ SystemMessage/ItemCloth.msbt|MarioColorClassic_Explain
+Trang phục này vẫn được yêu quý
+bởi người hâm mộ lâu năm. DK thì không.
+
+@@ SystemMessage/ItemCloth.msbt|MarioColorGold_Explain
+Trang phục này
+xài vàng tới bến luôn á.
+
+@@ SystemMessage/ItemCloth.msbt|MarioConductor_Explain
+Một trang phục được thiết kế
+cho cái phần nhỏ xíu trong ta
+muốn huơ que vào nhạc sĩ.
+
+@@ SystemMessage/ItemCloth.msbt|MarioCook_Explain
+Khăn choàng cổ đỏ là
+điểm nhấn thời trang
+không thể thiếu ở Núi Volbono.
+
+@@ SystemMessage/ItemCloth.msbt|MarioDoctor_Explain
+Chiếc áo khoác trắng
+được mặc bởi vị bác sĩ nổi tiếng
+chống lại những con virus sặc sỡ nhất.
+
+@@ SystemMessage/ItemCloth.msbt|MarioGunman_Explain
+Trang phục xưa cũ với cảm giác chinh chiến.
+Đấu súng với đấm bò
+là một sự lựa chọn nha.
+
+@@ SystemMessage/ItemCloth.msbt|MarioHariet_Explain
+Bên ngoài là chiếc đầm xinh xắn,
+cấu trúc bên trong đã mục
+và được giữ chỉ bằng 1 cọng chỉ.
+
+@@ SystemMessage/ItemCloth.msbt|MarioKing_Explain
+Trang phục oai nghiêm này
+lấy được ở Sườn núi Thỏ.
+
+@@ SystemMessage/ItemCloth.msbt|MarioKoopa_Explain
+Quái vật phun lửa đáng sợ thân đầy gai
+như Bowser mà diện đồ thì trông cũng khá bảnh.
+
+@@ SystemMessage/ItemCloth.msbt|MarioPainter_Explain
+Trang phục mà bạn mong đợi
+một hoạ sĩ phải mặc. Đã làm dơ sẵn giúp bạn.
+
+@@ SystemMessage/ItemCloth.msbt|MarioPeach_Explain
+Bản sao đầm cô dâu của Peach
+(dù đã có điều chỉnh lại theo số đo của Mario)
+
+@@ SystemMessage/ItemCloth.msbt|MarioPoncho_Explain
+Trang phục truyền thống ở khu vực Tostarena.
+Chống nắng và gió.
+
+@@ SystemMessage/ItemCloth.msbt|MarioRacer_Explain
+Bạn sẽ tận hưởng việc lái lụa hơn
+nếu mặc bộ này, đảm bảo luôn á.
+
+@@ SystemMessage/ItemCloth.msbt|MarioRango_Explain
+Trang phục khiêm tốn phục vụ hiệu quả
+cho mục đích. Nhưng không sang, chả thiết thực,
+thông minh hay thậm chí là để trông không ngu.
+
+@@ SystemMessage/ItemCloth.msbt|MarioSatellite_Explain
+Trang phục này đại diện cho
+viễn cảnh tương lai từng trông giống.
+
+@@ SystemMessage/ItemCloth.msbt|MarioSnowSuit_Explain
+Sau nhiều thập kỷ trong băng giá,
+CUỐI CÙNG cũng có
+một chiếc áo khoác bền và ấm áp.
+
+@@ SystemMessage/ItemCloth.msbt|MarioSuit_Explain
+Bạn có thể mặc trang phục này
+đi muôn nơi— lúc nào trông cũng ổn hết.
+
+@@ SystemMessage/ItemCloth.msbt|MarioSunshine_Explain
+Chiếc áo miền nhiệt đới thích hợp để nằm ườn
+trên bãi biển, ngắm cá heo, và có lẽ là
+dọn dẹp nhẹ nhàng mấy chỗ tường bị vẽ nữa.
+
+@@ SystemMessage/ItemCloth.msbt|MarioTopper_Explain
+Phiên bản nhái của một bộ đồ sang trọng,
+tinh sảo. Hôi mùi cà rốt và thất hứa.
+
+@@ SystemMessage/ItemCloth.msbt|Mario_Explain
+Bộ đồ dày dạn sương gió này
+đã đi qua nhiều chuyến phiêu lưu.
+
+@@ SystemMessage/ItemGift.msbt|SouvenirCrash1_Explain
+Cây nào mọc khắp Hòn đảo bị lãng quên.
+Đủ cứng cáp để phát triển ngay cả ở đầm lầy độc,
+nó đã trở nên khá phổ biến với giới làm vườn.
+
+@@ SystemMessage/ItemGift.msbt|SouvenirFall1_Explain
+Dáng chú khủng long này nom sinh động
+một cách ấn tượng, ngỡ như
+nghe nó gầm được luôn!
+
+@@ SystemMessage/ItemGift.msbt|SouvenirHat1_Explain
+Mấy chú ếch tí nị đội chiếc nón chóp tí hon
+để bảo vệ mình trông dễ thương cực,
+nên được làm thành đồ chơi nè!
+
+@@ SystemMessage/ItemGift.msbt|SouvenirHat2_Explain
+Mô hình của một cái tháp ở Vương quốc nón này
+rất phổ biến với du khách nhờ tài tái hiện
+tinh sảo và sát với bản gốc.
+
+@@ SystemMessage/ItemGift.msbt|SouvenirLake1_Explain
+Quả cầu tuyết thể hiện
+Quảng trường nước ở Hồ Lamode,
+dùng nước từ Vương quốc duyên hải.
+
+@@ SystemMessage/ItemGift.msbt|SouvenirLava1_Explain
+Lấy cảm hứng từ cư dân Núi Volbono,
+cặp niã cao - thấp dễ thương này
+trông hơi giống phụ huynh và con cái nhỉ.
+
+@@ SystemMessage/ItemGift.msbt|SouvenirLava2_Explain
+Thức ăn đồ chơi này giúp bạn vờ như mình
+đang nấu đồ thiệt từ Núi Volbono.
+Chúng cũng có thể chất lên nhau như khối!
+
+@@ SystemMessage/ItemGift.msbt|SouvenirPeach1_Explain
+Mấy cái gối tựa mang hoạ tiết nấm này
+chắc chắn bền bỉ với thời gian.
+Một tấm trải bàn cũng đi kèm với bộ gối này!
+
+@@ SystemMessage/ItemGift.msbt|SouvenirSky2_Explain
+Được tìm thấy khắp mọi nơi,
+những vị thần hộ vệ này dõi theo các nhà du hành
+như người bảo vệ thầm lặng.
+
+@@ SystemMessage/ItemGift.msbt|SouvenirSnow1_Explain
+Có cùng hoạ tiết với áo quần xứ Shiveria,
+tấm thảm này giữ ấm cực tốt
+cho ngón chân à nha.
+
+@@ SystemMessage/ItemMoon.msbt|MoonCap_Explain
+Mặt trăng năng lượng
+được đào lên ở ngoại vi Bonneton.
+
+@@ SystemMessage/ItemMoon.msbt|MoonForest_Explain
+Mặt trăng năng lượng nhặt được
+ở Vườn hơi nước trong Rừng sâu.
+
+@@ SystemMessage/ItemSticker.msbt|StickerPeachCoin_Explain
+Hình dán được thiết kế
+trông giống như đồng xu.
+
+@@ SystemMessage/ItemSticker.msbt|StickerPeachDokan_Explain
+Hình dán được thiết kế
+trông giống như cái ống.
+
+@@ SystemMessage/ItemUseItem.msbt|LifeMaxUpItem_Explain
+Vật phẩm hình trái tim này
+tăng số mạng tối đa của bạn.
+
+@@ SystemMessage/Kakku.msbt|Kakku_Talk
+{a}Tôi đang chu du khắp nơi để thả mình
+từ những nơi cao!
+===
+{a}Chỗ này trông khá ổn
+để lao xuống thiệt máu lửa nè! Ẽ Ẽ EOOO!
+
+@@ SystemMessage/NetworkRankingMessage.msbt|RankingNpc_Confirm
+Bạn có muốn kết nối với mạng lưới
+và xem thử Bảng xếp hạng không?
+
+@@ SystemMessage/NetworkRankingMessage.msbt|RankingNpc_PrivacyPolicyAgreement
+Bảng xếp hạng cho phép bạn xem
+thành tích của những người chơi khác
+trên toàn thế giới và chia sẻ của bạn.
+===
+Nếu bạn tham gia vào Bảng xếp hạng,
+các thống kê cùng biệt danh của bạn
+sẽ được thể hiện trong trò chơi.
+===
+Bạn có muốn kết nối vào mạng lưới
+và tham gia Bảng xếp hạng không
+
+@@ SystemMessage/NpcCapTalkDemo.msbt|Countup2
+{a}{a}Hãy thử xem nào?
+Chỉ cần ném tớ vào quả {i} địa cầu đó!
+
+@@ SystemMessage/NpcCapTalkDemo.msbt|JangoRescue
+{a}{a}Ái chà! {a}{a}Cảm ơn vì đã giải cứu.{a}
+{a}Nó thật khó chịu (và đúng hơn là nhòn nhọn!
+Tôi hy vọng nó không xảy ra một lần nào nữa ...
+===
+{a}{a}Bây giờ, để chúng ta lấy lại tinh thần,{a}{a}
+hãy đi thu thập một số {i} Mặt Trăng nào!
+
+@@ SystemMessage/NpcCapTalkDemo.msbt|MeetFirst02_B
+{a}{a}{a}Và để làm cho vấn đề tồi tệ hơn,
+tên quái vật đã bắt cóc em gái tôi!{a}
+
+@@ SystemMessage/NpcCapTalkDemo.msbt|MoonRockFirstMoonRockCamera
+{a}Cậu có cảm nhận được nó không?
+Giống như một đống năng lượng
+tập trung lại với nhau?{a} Hãy kiểm tra nó nào!
+
+@@ SystemMessage/NpcCapTalkDemo.msbt|Rocket1
+{a}Cậu đã làm được!{a}
+Và bây giờ chúng ta đã có {i} Nhiều Mặt Trăng!
+===
+{a}Nó mạnh bằng ba {i} Mặt trăng cộng lại -
+nó sẽ giúp con tàu di chuyển ngay lập tức!
+
+@@ SystemMessage/PaulineAtCeremony.msbt|ConfirmBackToCeremony
+{a}Bạn đã có một chuyến đi vui vẻ
+trên mấy giàn giáo chứ?
+Sẵn sàng trở về khán phòng chưa?
+
+@@ SystemMessage/PaulineAtCeremony.msbt|ConfirmBackToCeremony_rejected
+{a}Tuyệt vời!
+Tôi mừng là bạn thích {c}lễ hội{/c}
+nhiều như tôi thích hát vậy!
+
+@@ SystemMessage/RaceManMessage.msbt|FirstTimeLv2
+{a}Này, chúng ta đã có một tay đua mới!
+===
+{a}Bạn cũng sẽ giành được một phần thưởng hay ho
+nếu thắng nữa. Triển chứ?
+
+@@ SystemMessage/RaceManMessage.msbt|FirstTimeMoonNotExist
+{a}Hết giải rồi, anh bạn ạ.
+Nhưng muốn lập kỷ lục mới không?
+
+@@ SystemMessage/RaceManMessage.msbt|RetryMoonNotExist
+{a}Muốn thử lại không?
+Hết phần thưởng rồi, nhưng đua cho vui đi chứ!
+
+@@ SystemMessage/SessionMusicianEvent.msbt|Ceremony_Question_With_2D
+{a}Nè- nè! {a}{a}Bạn có nhạc {c}8-Bit {/c}hả!
+===
+{a}Ta hãy nổi lửa cho {c}lễ hộil {/c}này
+với chút âm nhạc đặc biệt nào!
+
+@@ SystemMessage/SessionMusicianEvent.msbt|SessionMayorNpc_MusicianEvent_1
+{a}Thành phố New Donk thật sự là cả thế giới
+với tôi đó...{a} Tôi không thể
+cảm ơn bạn đâu cho hết được, Mario ạ!
+===
+{a}Bạn thật sự phải tham gia vào
+{c}lễ hội{/c} cùng chúng tôi! Tôi muốn cảm ơn cả
+bạn và thành phố này với một sự bất ngờ.
+===
+{a}Bạn nghĩ bạn có thể tìm cho tôi
+{c}bốn {/c}nhạc sĩ đệm nhạc cho màn trình diễn
+nho nhỏ của tôi không? Dễ lắm.
+
+@@ SystemMessage/SessionMusicianEvent.msbt|SessionMayorNpc_MusicianEvent_10
+{a}Thế là đủ số nhạc sĩ cần thiết- cảm ơn nhé!
+Tôi thật ấn tượng bởi lòng kiên trì của bạn!
+Bạn nên cân nhắc ra tranh cử đi!
+===
+{a}Giờ thì tôi cần phải tìm cách giải quyết
+một vấn đề khác...{a} Bạn biết đấy,
+nhà máy năng lượng có vẻ như đang tạm ngừng.
+===
+{a}Chúng tôi cần nó để cung cấp năng lượng
+cho {c}lễ hội{/c}.
+Chắc bạn không rành làm việc dưới lòng đất nhỉ?
+
+@@ SystemMessage/SessionMusicianEvent.msbt|SessionMayorNpc_MusicianEvent_20
+{a}Cảm ơn nhé, Mario! Giờ thì bạn đã a hèm,
+cấp điện lại cho thành phố rồi,
+nên đã đến lúc bắt đầu lễ hội thôi!
+
+@@ SystemMessage/SessionMusicianEvent.msbt|SessionMayorNpc_MusicianEvent_24
+{a}Tuyệt! Tôi biết là
+bạn sẽ làm chúng tôi tự hào mà!
+
+@@ SystemMessage/SessionMusicianEvent.msbt|SessionMayorNpc_MusicianEvent_4
+{a}Bạn đã tuyển được một nhạc sĩ rồi!
+Hào hứng quá đi— cảm ơn nhé!
+===
+{a}Vẫn còn cần {c}ba{/c} người nữa cho {c}lễ hội{/c}.{a}
+Nếu bạn tìm được ai
+thì cứ chỉ họ đến chỗ tôi nhé.
+
+@@ SystemMessage/SessionMusicianEvent.msbt|SessionMayorNpc_MusicianEvent_5
+{a}Nếu có gặp nhạc sĩ nào khác,
+thì hãy hỏi họ về việc chơi trong lễ hội nhé.
+
+@@ SystemMessage/SessionMusicianEvent.msbt|SessionMayorNpc_MusicianEvent_6
+{a}Nhạc sĩ thứ hai đã xuất hiện rồi!{a}
+Wow! Xem mọi thứ
+có thể thật sự diễn ra rồi!
+===
+{a}Tôi vẫn cần thêm {c}hai {/c}người nữa
+để biểu diễn tại {c}lễ hội{/c}.{a} Nếu tìm được
+nhạc sĩ nào, thì chỉ sang chỗ tôi nhé.
+
+@@ SystemMessage/SessionMusicianEvent.msbt|SessionMayorNpc_MusicianEvent_7
+{a}Nếu có gặp nhạc sĩ nào khác,
+thì hãy hỏi họ về việc chơi trong lễ hội nhé.
+
+@@ SystemMessage/SessionMusicianEvent.msbt|SessionMayorNpc_MusicianEvent_8
+{a}Công tác chuẩn bị cho {c}lễ hội
+{/c}đang diễn ra suông sẻ, và trông có vẻ như
+bạn đang thật sự lập ra một ban nhạc rồi đấy!
+===
+{a}Ta chỉ cần thêm {c}một{/c} nhạc sĩ nữa thôi.{a}
+Bạn có nghĩ mình có thể
+mời thêm cho chúng tôi không?
+
+@@ SystemMessage/SessionMusicianEvent.msbt|SessionMayorNpc_MusicianEvent_9
+{a}Chúng tôi chỉ cần thêm {c}một{/c} nhạc sĩ nữa thôi.{a}
+Tôi khó lòng kềm chế nỗi nỗi háo hức mà!
+
+@@ SystemMessage/ShopMessage.msbt|ExplainCoin_City
+{a}Chào mừng đến cửa hàng bé nhỏ của chúng tôi.
+===
+{a}Có hai loại đồng xu:
+xu {i} và xu {i}.
+===
+{a}Xu {i} dùng đâu cũng được hết,
+nhưng bạn chỉ được dùng xu {i}
+ở vương quốc nơi bạn tìm thấy chúng mà thôi.
+
+@@ SystemMessage/ShopMessage.msbt|ExplainCoin_CityWoman
+{a}Chào mừng đến cửa hàng bé nhỏ của chúng tôi.
+===
+{a}Có hai loại đồng xu:
+xu {i} và xu {i} coins.
+===
+{a}Xu {i} thì dùng ở đâu cũng được,
+nhưng bạn chỉ được dùng xu {i}
+ở vương quốc nơi bạn tìm thấy chúng thôi.
+
+@@ SystemMessage/ShopMessage.msbt|ExplainCoin_Lake
+{a}Chào mừng, nhà du hành.
+===
+{a}Có thể bạn đã biết là đồng xu
+thì có hai loại nhỉ: Xu {i} và xu {i} .
+===
+{a}Xu {i} ở đâu được chấp nhận hết,
+nhưng xu {i} thì chỉ dùng được
+ở vương quốc bạn tìm thấy chúng thôi.
+
+@@ SystemMessage/ShopMessage.msbt|ExplainCoin_Lava
+Chào mừng, chào mừng!
+===
+Xu thì được chia làm hai loại:
+Xu {i} và xu {i} nhen.
+===
+Xu {i} thì đâu cũng dùng được,
+nhưng xu {i} thì chỉ được dùng
+ở vương quốc nơi bạn tìm thấy chúng thôi.
+
+@@ SystemMessage/ShopMessage.msbt|ExplainCoin_Moon
+{a}Chào bạn, chào mừng nhé!
+===
+{a}Bạn biết là có loại đồng xu rồi nhỉ?
+Xu {i} và xu {i} á?
+===
+{a}Xu {i} ở đâu cũng xài được hết,
+còn xu {i} thì chỉ xài được
+ở vương quốc nơi bạn tìm thấy chúng thôi hà.
+
+@@ SystemMessage/ShopMessage.msbt|ExplainCoin_Peach
+{a}Chào bạn, chào mừng nhé!
+===
+{a}Bạn biết là có loại đồng xu rồi nhỉ?
+Xu {i} và xu {i} á? 
+===
+{a}Xu {i} ở đâu cũng xài được hết,
+còn xu {i} thì chỉ xài được
+ở vương quốc nơi bạn tìm thấy chúng thôi.
+
+@@ SystemMessage/ShopMessage.msbt|ExplainCoin_Sky
+{a}Chào mừng đến cửa hàng bé nhỏ của chúng tôi.
+===
+{a}Có hai loại đồng xu:
+Xu {i} và xu {i} .
+===
+{a}Xu {i} thì dùng ở đâu cũng được,
+nhưng bạn chỉ được dùng xu {i}
+ở vương quốc nơi bạn tìm thấy chúng thôi.
+
+@@ SystemMessage/ShopMessage.msbt|ExplainCoin_SkyWoman
+{a}Chào mừng đến cửa hàng bé nhỏ của chúng tôi.
+===
+{a}Có hai loại đồng xu:
+Xu {i} và xu {i}.
+===
+{a}Xu {i} thì dùng ở đâu cũng được,
+nhưng bạn chỉ được dùng xu {i}
+ở vương quốc nơi bạn tìm thấy chúng thôi.
+
+@@ SystemMessage/ShopMessage.msbt|ShopText_SendCloset_Cap
+{a}Khi nào muốn thay đồ,
+thì bạn cứ tìm một cái tủ nhé.
+
+@@ SystemMessage/ShopMessage.msbt|ShopText_SendCloset_CapWoman
+{a}Khi nào muốn thay đồ,
+thì bạn cứ tìm một cái tủ nhé.
+
+@@ SystemMessage/ShopMessage.msbt|ShopText_SendCloset_Lava
+Chúng tôi có một chiếc tủ xinh xắn
+để thay đồ nếu bạn cần.
+
+@@ SystemMessage/ShopMessage.msbt|ShopText_SendCloset_Sand
+Bạn có thể dùng chiếc tủ ở đằng kia
+để thay đồ nếu muốn.
+
+@@ SystemMessage/ShopMessage.msbt|ShopText_SendHomeSticker_Cap
+{a}Tôi sẽ dán hình này
+lên {i} Odyssey cho bạn
+
+@@ SystemMessage/ShopMessage.msbt|ShopText_SendHomeSticker_CapWoman
+{a}Tôi sẽ dán hình này
+lên {i} Odyssey cho bạn
+
+@@ SystemMessage/ShopMessage.msbt|ShopText_SendHomeSticker_City
+{a}Tôi sẽ dán hình này
+lên {i} Odyssey cho bạn
+
+@@ SystemMessage/ShopMessage.msbt|ShopText_SendHomeSticker_CityWoman
+{a}Tôi sẽ dán hình này
+lên {i} Odyssey cho bạn
+
+@@ SystemMessage/ShopMessage.msbt|ShopText_SendHomeSticker_Clash
+{a}Tôi sẽ dán hình này
+lên {i} Odyssey cho bạn
+
+@@ SystemMessage/ShopMessage.msbt|ShopText_SendHomeSticker_Forest
+Chúng tôi sẽ dán hình này
+lên {i} Odyssey cho bạn
+
+@@ SystemMessage/ShopMessage.msbt|ShopText_SendHomeSticker_Lake
+{a}Chúng tôi sẽ lo vụ dán hình này
+lên {i} Odyssey.
+
+@@ SystemMessage/ShopMessage.msbt|ShopText_SendHomeSticker_Moon
+{a}Chúng tôi sẽ dán hình này
+lên {i} Odyssey cho bạn
+
+@@ SystemMessage/ShopMessage.msbt|ShopText_SendHomeSticker_Peach
+{a}Chúng tôi sẽ dán hình này
+lên {i} Odyssey cho bạn
+
+@@ SystemMessage/ShopMessage.msbt|ShopText_SendHomeSticker_Sky
+{a}Tôi sẽ dán hình này
+lên {i} Odyssey cho bạn
+
+@@ SystemMessage/ShopMessage.msbt|ShopText_SendHomeSticker_SkyWoman
+{a}Tôi sẽ dán hình này
+lên {i} Odyssey cho bạn
+
+@@ SystemMessage/ShopMessage.msbt|ShopText_SendHomeSticker_Waterfall
+{a}Tôi sẽ dán hình này
+lên {i} Odyssey cho bạn
+
+@@ SystemMessage/ShopMessage.msbt|ShopText_SendHomeSticker_WaterfallWoman
+{a}Tôi sẽ dán hình này
+lên {i} Odyssey cho bạn
+
+@@ SystemMessage/ShopMessage.msbt|TalkFromBack_Sand1
+{a}Eeeee!{a} Phù...
+{a}Bạn làm tôi sợ hết hồn luôn á!
+===
+{a}{a}Muốn mua đồ không?
+Làm ơn. Dùng cửa trước đi!
+
+@@ SystemMessage/ShopMessage.msbt|TalkFromBack_Sand2
+{a}Eeeee!{a} Phù...
+{a}Bạn làm tôi sợ muốn xỉu luôn á!
+===
+{a}{a}Muốn mua đồ không?
+Dùng cửa trước nhé, làm ơn!
+
+@@ SystemMessage/ShopMessage.msbt|TalkFromBack_SandUseAlready
+{a}Eeeeeeee!
+===
+Giỡn chơi thôi.
+{a}Trò đó quá xưa để bị dính nữa rồi.
+===
+{a}Lúc nào bạn muốn quay lại cũng được.
+Nhưng hãy dùng cửa trước, được chứ?
+
+@@ SystemMessage/SnowManLeader.msbt|Balloon00
+{a}Hừm. Không thể bắt đầu
+mà thiếu một tay đua được.
+
+@@ SystemMessage/SnowManLeader.msbt|Balloon01
+{a}Mấy cuộc đua gần đây
+làm tôi hồi hộp kinh!
+
+@@ SystemMessage/SnowManLeader.msbt|Talk_26
+{a}Tiếc ghê.
+Đây là quà vì có tham dự của bạn.
+
+@@ SystemMessage/SnowManLeader.msbt|Talk_29
+{a}Phần thưởng lớn cho cuộc đua này là
+một {i} Mặt trăng năng lượng.
+===
+{a}Giờ thì bạn có muốn đua không?!
+
+@@ SystemMessage/SnowManLeader.msbt|Talk_31
+{a}Đã một thời gian rồi
+chúng tôi không có cuộc đua nào,
+nên phải bắt đầu tập luyện chút thôi.
+
+@@ SystemMessage/SnowManLeader.msbt|Talk_32
+{a}Tôi cho là không phải ăn may nhỉ -
+Bạn đúng hàng xịn nha.
+Hãy nhận lấy {i} Mặt trăng năng lượng!
+
+@@ SystemMessage/SnowManLeader.msbt|Talk_36
+{a}Đường đua này dài đấy.
+Bạn sẽ cần vận dụng hết kỹ năng tuyệt vời của mình.
+===
+{a}Phần thưởng là một {i} Mặt trăng năng lượng.
+Bạn sẽ tham gia chứ? Dĩ nhiên rồi!
+
+@@ SystemMessage/SnowManLeader.msbt|Talk_40
+{a}Cuối cùng thì!
+{a}Giờ bạn sẽ cho chúng tôi xem tốc độ thật sự chứ!
+===
+{a}Phần thưởng chung cuộc là {i} Mặt trăng năng lượng.
+Bạn sẽ tham gia chứ? Dĩ nhiên rồi!
+
+@@ SystemMessage/SnowManLeader.msbt|Talk_42
+{a}Chào mừng bạn đến đường đua bí mật.
+===
+{a}Chỉ vài tay đua nhất định
+thì mới được tham gia thôi.
+
+@@ SystemMessage/SnowManLeader.msbt|Talk_44
+{a}Tài nghệ Người tuyết siêu thanh của bạn
+chả bao giờ là hết gây ấn tượng cả.
+===
+{a}Bạn có thể đua bất kỳ khi nào mình muốn.
+Giờ hãy đặt mục tiêu cho bản thân-
+không một ai có thể địch lại bạn hết Ha-HAAA!
+
+@@ SystemMessage/SphinxQuiz.msbt|SphinxQuiz_QuizHackParadeSavage_Correct4
+{a}{a}Hừm.
+Ta cho mình không còn nên cảm thấy bất ngờ
+trước những câu trả lời đúng của bạn bữa.
+
+@@ SystemMessage/SphinxQuiz.msbt|SphinxQuiz_QuizHackParadeSavage_Question3
+{a}{a}Bạn sẽ nhớ điều gì nhất
+về những chuyến phiêu lưu
+băng qua các vương quốc?
+
+@@ SystemMessage/SphinxQuiz.msbt|SphinxQuiz_QuizMoon_006
+{a}{a}Phải, hỡi người sở hữu những câu trả lời đúng.
+Vẫn còn nhiều việc khác nữa
+mà bạn nên dành thời gian để làm.
+
+@@ SystemMessage/SphinxQuiz.msbt|SphinxQuiz_QuizMoon_38
+{a}{a}Hự! {a}{a}Hnnnnggghhhhh!
+===
+{a}{a}Ughugugugugu! {a}{a}Gahgagagaga!
+===
+{a}{a}{a}Không thể nào!
+Bạn nào có thể trả lời đúng hết được!
+===
+{a}{a}Nhưng ta cho là bản thân không thể giữ phong độ
+mãi mãi được...{a} {a}{a}Làm tốt lắm! Hãy nhận lấy này.
+
+@@ SystemMessage/SphinxQuiz.msbt|SphinxQuiz_QuizMoon_39
+{a}{a}Hừm! Wahahahaha!
+Chắc chắn là không rồi! Sai quá là sai!
+===
+{a}Đi về cẩn thận đấy!{a}
+{a}{a}Tôi sẽ nói là coi chừng bước đi nhỉ,
+nhưng chỗ này toàn lơ lửng. Ha!
+
+@@ SystemMessage/SphinxQuiz.msbt|SphinxQuiz_QuizSea_07
+{a}{a}Bwahahaha!{a} {a}Thú vị đó.
+{a}{a}Mấy câu trả lời sai sao mà nhộn quá đi!
+===
+{a}{a}Thế nhé, gặp lại bạn lần sau!
+
+@@ SystemMessage/SphinxQuiz.msbt|SphinxQuiz_QuizSea_15
+{a}{a}Bwahakahakaha!
+===
+Sai be sai bét sai bấy nhầy!
+===
+{a}Câu trả lời chắc hẳn đã vụt qua khỏi đầu bạn hả!
+{a}Có lẽ giờ bạn cũng nên
+lội qua chỗ khác luôn đi, anh bạn ạ.
+
+@@ SystemMessage/SphinxQuiz.msbt|SphinxQuiz_QuizSea_17
+{a}{a}Khi mà bạn, nhà du hàng quả cảm,
+biến thành một chú cá đỏ,
+thì bạn nhận được năng lực gì khi lắc {i}?
+
+@@ SystemMessage/SphinxQuiz.msbt|SphinxQuiz_QuizSea_30
+{a}{a}Chính xác! {a}Nhưng...
+===
+{a}{a}Có biết thiệt không đó?{a} {a}Nơi này là chỗ bình thường
+để mặc đồ bơi mà, phải không? Với lại
+đồ hải tặc cũng ngầu nữat! Thậm chí đồ lót thì...
+===
+{a}Chờ đã...{a}
+{a}Là đoán mò rồi, phải không?!{a}
+{a}Đúng là đoán mò luôn!{a} {a}Hên quá ha!
+
+@@ SystemMessage/SphinxQuiz.msbt|SphinxQuiz_QuizSea_38
+{a}{a}Hự! {a}{a}Hnnnnggghhhhh!
+===
+{a}{a}Ughugugugugu! {a}{a}Gahgagagaga!
+===
+{a}{a}{a}Không thể nào!
+Bạn nào có thể trả lời đúng hết cơ chứ!
+===
+{a}{a}Nhưng ta cho là mình chả thể giữ phong độ
+mãi mãi được...{a} {a}{a}Làm tốt lắm! Hãy giữ lấy này.
+
+@@ SystemMessage/SphinxQuiz.msbt|SphinxQuiz_SphinxQuiz_1
+{a}{a}Xin chào, nhà du hành,
+và cả cái nón của bạn nữa.
+Bạn có thể trả lời câu đố của ta chứ?
+
+@@ SystemMessage/SphinxQuiz.msbt|SphinxQuiz_SphinxQuiz_10
+{a}{a}Bạn vẫn chưa thấy ngán sao?
+Thế thì hãy xem xem
+bạn sẽ trả lời câu này thế nào nào.
+
+@@ SystemMessage/SphinxQuiz.msbt|SphinxQuiz_SphinxQuiz_35
+{a}{a}Hah!{a}{a} Hahaha!
+===
+{a}Ta biết ngay mà! {a}{a}Biết ngay là bạn không thể nào
+tiếp diễn như vậy được!{a} {a}Không một ai có thể cả!
+===
+{a}{a}A hèm.
+Bạn trả lời sai rồi.{a} {a}Heehee.
+
+@@ SystemMessage/SphinxQuiz.msbt|SphinxQuiz_SphinxQuiz_7
+{a}{a}Đúng rồi!
+(Có lẽ câu đó cũng chả phải đánh đố gì cho lắm...)
+Dù gì thì, tiếp nào.
+
+@@ SystemMessage/StageMapMessage.msbt|TxtCaption06_Cap
+Những cây cột ló ra...
+Mấy cây cột gỗ này từng được dùng làm vách ngăn hay giá treo.
+Nếu chúng chắn đường thì bạn có thể dọng xuống, nhưng nên rút ra thì tốt hơn.
+
+@@ SystemMessage/StageMapMessage.msbt|TxtCaption06_Clash
+Biểu tượng từ thuở hồng hoang.
+Giờ thì cả thế giới đều thấy, biểu tượng nổi tiếng được cho là xuất thân
+từ những hòn đảo này. Nhưng nó muốn nói lên điều gì? Bí ẩn không bao giờ được hé lộ.
+
+@@ SystemMessage/StageMapMessage.msbt|TxtCaption06_Lava
+Phô mai cứng như đá.
+Phô mai ở Núi Volbono khá là cứng, hẳn là vì bị để gần dung nham
+và gần như khô đét. Dân địa phương phải đục ra bằng búa- Tham gia tuỳ thích!
+
+@@ SystemMessage/StageMapMessage.msbt|TxtCaption06_Peach
+Không phải nấm
+Mấy quả này phát triển mạnh mẽ trong khí hậu ấm áp nơi đây
+và là món khoái khẩu của nhiều sinh vật sinh sống ở Vương quốc nấm.
+
+@@ SystemMessage/StageMapMessage.msbt|TxtCaption06_Sand
+Moe-Eye rất thích kính mát của mình
+Sẽ chạy nếu bị rượt, nhưng là những dư dân tự hào
+từ lâu đã sinh sống trong khu phế tích này. Vui lòng giữ lịch sự.
+
+@@ SystemMessage/StageMapMessage.msbt|TxtCaption06_Sky
+Cái hố
+Dọc theo những bức tường, mấy cái hố này được dùng để bắn
+vào kẻ đột nhập nhưng ngày nay bạn sẽ tìm thấy quỷ hay rắn nhiều hơn là mũi tên.
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents01_Attack
+Toà tháp này từng thu thập
+năng lượng từ sấm sét
+trong mây sấm thường xuyên có ở đây.
+Có người nói nó bị phá huỷ
+vì bị sét đánh liên tục, nhưng có người
+nhìn vào hình dạng bất thường
+của toà tháp đổ nát và tự hỏi liệu
+nguyên sụp đổ có phải hoàn toàn khác.
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents01_Clash
+Ít ai ghé qua những hòn đảo xa xăm
+bị bao quanh bởi độc này,
+nhưng độc đã hoà với cây
+tạo nên bước tiến hoá độc đáo.
+Có một sự hoà hợp lạ kì giữa
+thảm thực vật sặc sỡ, động vật lạ lùng
+và biển độc bao quanh chúng.
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents01_Cloud
+Có lẽ ai cũng từng nhìn lên
+những tầng mây và tưởng tượng
+cảm giác sống giữa chúng thì như thế nào.
+Hoá ra, dù nghe vi diệu đến đâu,
+thì đã từng có một vương quốc
+với những cư dân nhìn xuống
+từ thiên đường đầy mây mềm mềm này thật.
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents01_Forest
+Không ai biết được người nào đã chế tạo ra
+những cổ máy trên vùng đất này,
+nhưng ngày nay, các thợ làm vườn hơi nước
+duy trì những vườn hoa kỳ vĩ nhất thế giới.
+Chiếc lồng khổng lồ điều khiển khí hậu
+và tự vận hành, không cần được bảo trì
+từ thuở xa xưa đến giờ.
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents01_Lake
+Hồ Lamode, vùng đất của thời trang
+Quảng trường dưới dưới được bảo vệ
+bởi một vòm kính, nhưng chớ có lo,
+vẫn có không khí để thở mà.
+
+Khi bạn nhìn lên hồ từ bên trong
+của quảng trường, bạn có thể thấy
+Dorrie bơi lượn giữa khung cảnh choáng ngợp.
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents01_Moon
+Truyền thuyền kể về nữ thần mặt trăng,
+và lễ cưới này được cho là
+để tôn vinh bà, dù chẳng ai biết chắc nữa.
+Phong cảnh đẹp sững sờ
+tương phản trên nền trời đen,
+là biểu tượng của Sườn núi Honeylune.
+Các lễ cưới nơi đây thường được mở ra
+để các nhà du hành may mắn cùng tham dự.
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents01_Peach
+Vì Công chúa Peach thường vắng mặt
+ở vương quốc, nên thần dân của cô ấy
+đã tự chế tác ra chân dung bằng kính màu
+của cô ấy lên ban công lâu đài.
+Dù không bằng người thật,
+nhưng nó mang lại niềm an ủi
+cho những cư dân khi công chúa
+không thể ở cùng với họ.
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents01_Sand
+Một thị trấn phục vụ như nơi tụ tập
+khách du lịch đến viếng thăm
+Kim tự tháp ngược.
+Những toà nhà sặc sỡ và con người vui vẻ
+mang lại sự chào đón nồng ấm.
+Họ rất sẵn lòng chỉ đường
+nên đừng ngại nói lời chào hỏi.
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents01_Sea
+Một kỳ quang được biết đến như
+Tháp thuỷ tinh không chỉ kỳ vĩ
+mà còn chiếm vai trò quan trọng
+trong sản xuất đặc sản Nước khoáng có ga.
+
+Đứng trên Cung điện thuỷ tinh,
+công trình kiến trúc xinh đẹp độc đáo.
+Đây là một báu vật để khám phá!
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents01_Sky
+Chớ có trêu ghẹo các yêu tinh Stairface
+canh giữ vương quốc này. Khi phát hiện
+kẻ đột nhập, họ sẽ đập cây búa khổng lồ
+của mình xuống, không nói nhiều.
+Mặt khác, bạn phải ngưỡng mộ
+sự dai dẳng và đạo đức làm việc của họ.
+Những vết sẹo trên mặt họ cho thấy
+họ không dễ dàng bỏ cuộc đâu.
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents01_Snow
+Vương quốc tuyết là thế giới
+băng tuyết cóng người nhưng mãn nhãn.
+Hãy cẩn thận—Lỡ bước là bạn sẽ
+rơi xuống biển lạnh nguy hiểm đấy.
+Mặc cho cái lạnh, thị trấn Shiveria
+nổi tiếng với lòng hiếu khách ấm áp,
+vào ngày đẹp trời, quang cảnh
+thật không đâu sánh bằng.
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents01_Special1
+Toà tháp bằng đá kệch cỡm được khắc
+theo lệnh của Bà Broode yêu rau củ,
+chủ nhân trị vì Sườn núi Thỏ.
+
+Tay sai của bà ta, các Broodals,
+sống trong đó và luôn nồng nhiệt
+"chào đón" khách ghé qua.
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents01_Waterfall
+Có rất nhiều thác nước ở Vương quốc thác nước,
+nhưng nơi được biết đến như
+Thác hoá thạch thì đặc biệt.
+
+Có ít kỳ quang thiên nhiên nào
+kỳ vĩ bằng cả triệu tấn nước
+đổ xuống mỗi giây từ bộ xương
+loài triceratops khổng lồ này.
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents02_Cap
+Trong thị trấn, bạn sẽ để ý thấy ngay
+những ngôi nhà dạng nón độc đáo.
+Các công trình này vừa là nhà,
+vừa là tàu bay cho các Bonneter,
+họ rất tự hào về chúng.
+
+Vài cái "nhà thuyền" lớn hơn
+thậm chí còn có 2 tầng. Là nhà riêng
+nên bạn không được vào trong,
+nhưng họ không phiền nếu có người
+leo lên nhà mình đâu. Có lẽ
+leo lên đỉnh nhà riêng là chuyện bình thường
+với những người giống cái nón.
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents02_Clash
+Loài Wiggler nhiệt đới ở đây không hung dữ
+và thường là những sinh vật thân thiện.
+Tuy nhiên, bạn nên tránh chúng
+vì lý do an toàn. Chúng giãn ra
+và thu người liên tục, với sở thích
+vương mình qua các đường chính.
+Do đó bạn cần phải đợi đúng lúc
+để băng qua. Hành vi này giúp chúng
+có biệt danh là "Đèn giao thông trên đảo".
+Hãy nhớ nhìn kỹ hai bên
+rồi mới băng qua nhé.
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents02_Cloud
+Dù các thành phần cấu tạo nên mây
+thì cực kỳ nhỏ và nhẹ,
+các nhà nghiên cứu gần đây đã phát hiện ra
+một loại vật chất như mây
+mà ta có thể đi bộ lên. Được tìm thấy
+đầu tiên ở Thác hoá thạch,
+vật chất này có thể thay hình đổi dạng
+và thậm chí là chở nặng.
+
+Khám phá này đã thôi thúc
+các nhà nghiên cứu nhất định
+mở cuộc điều tra về việc liệu đây có phải là
+"Vương quốc mây" trên trời không.
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents02_Forest
+Du khách được chào đón không chỉ
+bởi không khí ẩm, mà còn bởi
+các người máy chăm hoa.
+Họ được biết đến như Thợ làm vườn hơi nước,
+cư dân lâu nay nơi đây. Bạn sẽ kinh ngạc
+trước khả năng làm việc lâu dài không cần nghỉ,
+mà kết quả vẫn hoàn hảo của họ.
+Ngoài ra, họ rất yêu hoa-
+còn trồng hoa cả trên đầu nữa!
+Bạn sẽ cảm nhận trái tim ấm áp của họ,
+từ những đoá hoa cũng như ống hơi nước
+xả ra từ trong người họ.
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents02_Lava
+Trên đường tới Núi Volbono, bạn sẽ
+băng qua một Thị trấn cổ, được bao quanh
+bởi bức tường đổ nát từng ôm lấy nó.
+Những tường đá vững chải này thậm chí
+còn gợi ý về sự giàu có thời
+xa xưa.Trên đỉnh tường còn có đụng muối,
+do gió tự nhiên mang tới, du khách
+có thể đi trên tường- hãy thử nếu có cơ hội.
+Phong cảnh nơi đây rất khác biệt
+so với cảnh sắc ở Quảng trường Peronza,
+nhưng vẫn hớp hồn không kém.
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents02_Moon
+Bề mặt của mặt trăng thì gồ ghề
+nhưng vẫn có vài sinh vật sống ở nơi đây.
+Hãy cẩn trọng nếu muốn tiếp cận
+để tìm hiểu vẻ ngoài độc đáo
+và cách di chuyển của chúng
+do chúng có gai nhọn. Sẽ tốt hơn
+nếu quan sát chúng từ nơi an toàn,
+
+Thú vị thay, các sinh vật tương tự
+cũng có ở Vương quốc duyên hải.
+Phải chăng sự sống
+trên hành tinh chúng ta (bắt nguồn từ biển)
+thực chất được sinh ra từ mặt trăng?
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents02_Peach
+Vào thời xa xưa, các toà tháp rải rác
+ở nơi đây từng là tháp canh, Giờ thì
+chúng được dùng để cất giữ
+và bảo tồn những bức hoạ bí ẩn.
+Các kiệt tác cực kỳ chi tiết này thật đến mức
+người xem đồn về việc bị cuốn
+vào thế giới khác trong tranh.
+
+Tuy nhiên, rất hiếm khi du khách
+được phép xem chúng
+vì các mối nguy không báo trước,
+thế nên không nên cứ thích là đến.
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents02_Sand
+Đi về phía bắc của thị trấn và bạn sẽ
+được chào đón bởi các phế tích
+cổ xưa rải rác trong sa mạc bao la.
+Dù nhiều nơi đầy rẫy các Bullet Bill
+nhưng tầm quan trọng của chúng
+vẫn ngang ngửa như các di tích.
+
+Mắt bạn sẽ bị thu hút
+bởi một toà tháp bằng đá ở trung tâm phế tích.
+Vì cái lổ trải dài ở dưới lòng đất mà
+cát lún đã trở thành một vấn đề
+ở khu vực này, hãy cẩn trọng.
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents02_Sea
+Bốn đài nước ở Bubblaine
+phun nước biển về phía Tháp thuỷ tinh.
+Đại dương nơi đây ngoài có ga
+thì không có gì đặc biệt. Tuy nhiên,
+khi được trộn trong Tháp Thuỷ tinh
+thì lại tạo nên Nước khoáng có ga
+với mùi vị đậm đà và tao nhã!
+
+Thứ nước uống quý giá này
+được cho là mang vận may,
+hạnh phúc và tình yêu cho người uống vào,
+điều này khiến nó được bày ra
+trong nhiều lễ cưới.
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents02_Sky
+Kiến trúc của vương quốc này khá độc đáo.
+Mái được làm từ ngói nặng,
+xếp lên nhau và sẽ không bung
+nếu có đi trên đó. Chúng cũng tạo ra
+sự nhất quán trong thiết kế,
+càng làm tăng thêm vẻ đẹp cho cung điện.
+
+Dù cho bạn có thể di chuyển trên nóc,
+thì cung điện vẫn toạ lạc khá cao trên trời,
+nên lỡ ngã xuống thì chết chắc.
+Nó cũng chả phải chỗ đứng vững nhất,
+nên cẩn thận nha!
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents02_Snow
+Shiveria là một nơi trú ngụ
+được đào lên từ dưới lớp băng tuyết.
+Nơi đây ấm áp hơn so với trên đó,
+nhưng bạn vẫn sẽ phải mặc ấm đấy.
+
+Mặc cho cái lạnh, những cư dân
+Shiveria thân thiện sẽ làm tan chảy
+trái tim của bất kỳ du khách nào.
+Nếu có ghé thăm quảng trường trung tâm,
+bạn sẽ cảm nhận đam mê cháy bỏng
+của họ với cuộc đua truyền thống.
+Hãy xem thử trên màn hình
+và bạn cũng sẽ bị cuốn vào không khí đó nữa!
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents02_Special1
+Chịu trách nhiệm tiếp khách hàng
+thay mặt cho công ty tổ chức
+lễ cưới của Broodals, Topper
+thường được thấy ở đây, xử lý vấn đề.
+
+Bạn có thể thấy hắn ta nghiêm túc
+với đánh nhau đến mức nào
+qua số nón hắn chất trên đầu:
+Hắn sẽ không đụng vào số nón dự trữ
+trừ phi gặp đối thủ nguy hiểm nhất.
+Nên nếu đấu với hắn
+và hắn dùng hầu hết chỗ nón,
+thì bạn nên cảm thấy vinh dự... Và khiếp sợ đi.
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents02_Special2
+Từ đây, bạn có thể quan sát
+dải ngân hà lấp lánh theo những cách
+ở nhà không bao giờ thấy được.
+Khe nứt Culmina chứa những sự sống
+độc đáo khác xa với Mảng tối
+và Honeylune. Nếu cảm thấy buồn bã,
+thì hãy ngẩng nhìn lên Dải ngân hà
+từ nơi này nhé.
+
+Bạn có thể nhìn thấy từng vì sao
+nhấp nhánh, trùng trùng điệp điệp.
+
+Tất cả sẽ ổn thôi-Bạn không đơn độc mà.
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents02_Waterfall
+Kiến trúc bằng đá ở gần thác nước lớn
+duy trì sự cân bằng một cách vi diệu
+ngay tại vị trí của nó,
+trong suốt nhiều thiên niên kỷ qua.
+
+Một điểm đặc biệt thú vị là
+những khối vật chất bí ẩn được khảm vào đá.
+Các khối này là lý do vì sao có học thuyết
+công trình này rơi xuống từ trên trời.
+Dù khó chứng minh được, nhưng
+vẫn khó để hoài nghi khi ngắm nhìn
+các công trình đá nhiệm màu này.
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents03_Attack
+Chỉ nhờ có tài xây dựng
+của người Crumbleden mà vẫn còn
+các phế tích đọng lại nơi đây để tham quan.
+Phong các xây dựng của họ
+vững chắc, dễ cảm thụ nhưng
+điều mà họ đã hy vọng đạt được
+khi sử dụng sức mạnh đáng sợ của sấm sét
+thì vẫn chưa rõ. Có giả thuyết cho rằng
+quảng trường tròn trên đỉnh tháp
+được xây là để giao chiến.
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents03_Cap
+Cây cầu kết nối quảng trường trung tâm
+với các gọn đồi được gọi là Cầu mắt kính.
+Một kiến trúc dài, uốn cong hai nhịp
+với phần bên dưới ẩn trong biển mây.
+Khi nhìn rồi thì bạn sẽ hiểu được
+biệt danh trìu mến của nó ngay.
+Nhiều du khách ưa thích
+cảm giác phấn khích khi lăn qua
+cấu trúc uốn lượn của nó— hãy nhớ thử nhé!
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents03_City
+Có lẽ chỉ có một thương hiệu mà cả
+thế giới đều biết, đó chính là Nón Điên Rồ.
+Cửa hàng chính của họ
+nằm ngay tại thành phố New Donk.
+
+Phần phía trước độc đáo
+được cải biên từ một nhà hát cũ.
+Không gian nhà hát không còn cần nữa
+khi mà có rất nhiều nhạc sĩ đường phố.
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents03_Clash
+Thế lực trị vì không thể bàn cãi
+của bầu trời là Klepto.
+Loài chim lớn này có thị lực
+cho phép nó thấy con mồi từ xa
+trước khi xà xuống để lập tức bắt đi.
+Một khi đã nằm trong móng vuốt
+sắc nhọn của nó, thì sẽ khá khó
+để thoát rat, nhiều du khách
+nhỏ con đã bị quắp đi bằng cách này.
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents03_Cloud
+Một khi các nhà nghiên cứu bắt đầu
+tìm hiểu bầu trời, họ nhanh chóng
+tìm thấy một bề mặt bằng chất bay được,
+gọi là Đấu trường Nimbus.
+
+Bí ẩn thay, bề mặt có những dấu tích
+thể hiện chính xác chu kỳ
+mọc và lặn của mặt trăng.
+Giờ thì, bên cạnh câu hỏi "Như thế nào"
+họ còn phải họi "Tại sao" nữa.
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents03_Forest
+Trong lúc chiêm ngưỡng
+những đoá hoa tuyệt đẹp, bạn còn có thể
+may mắn bắt gặp Bó hoa cưới lừng danh
+ở Vườn hơi nước nữa.
+Những đoá hoa trắng khổng lồ
+mê hoặc mọi ánh nhìn lên nó.
+Nghe tên cũng đủ biết,
+nó là bó hoa nổi tiếng nhất trong các đám cưới,
+được săn lùng bời các nhà tổ chức
+đám cưới trên toàn thế giới.
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents03_Lake
+Phù hợp với một vương quốc
+thời trang lừng danh, bạn có thể thấy
+nghệ thuật khoá kéo ở khắp nơi.
+Chúng có thể tự do kéo kín hoặc mở ra,
+nên có lẽ chúng còn có
+một ý nghĩa sâu xa hơn...
+
+Nói là vậy, khoá kéo này còn hơn
+cả vật trang trí. Nó hoạt động được đấy,
+nên hãy ghé qua thử nhé!
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents03_Lava
+Điểm nhấn trong năm của Núi Volbono
+là Lễ hội nấu ăn, nơi du khách
+từ khắp thế giới đổ xô đến
+để nếm thử Món hầm tuyệt hảo nổi tiếng.
+Dù được nấu trên núi lửa
+là kỳ quang lớn để chiêm ngưỡng,
+nhưng bản thân nó lại có mùi vị
+tinh tế một cách ngạc nhiên, thường được
+miêu tả là như một "đặc sản tan trong miệng".
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents03_Moon
+Sở hữu tính kim loại, thật khó để
+hình dung làm cách nào mà
+Đá mặt trăng hình thành trong tự nhiên,
+nhưng chúng thì đầy ấp ở nơi này.
+Những viên đá tương tự cũng được
+tìm thấy ở nhiều nơi trên hành tinh,
+và sự hình thành của chúng vẫn
+là một ẩn số. Chúng tôi đề xuất bạn
+tìm thử một viên và nghiềm ngẫm
+bí ẩn của nó thật gần xem!
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents03_Peach
+Các Toad của Vương quốc nấm
+xem trọng sự thư giãn và đã tạo nên
+vài địa điểm đáng yêu ở sân lâu đài
+vì mục đích đó. Dù là quá nhỏ hay
+quá to, nhưng với đủ đồ trang trí,
+thì những quảng trưởng và mảnh sân này
+lại càng tô điểm hơn nữa
+cho những nét đẹp màu sắc nhất
+của vương quốc này.
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents03_Sky
+Tháp cung điện làm nổi bật phần thành luỹ
+bên trong, và cánh cổng dẫn tới nó
+được gác bởi các pho tượng đáng sợ.
+
+Tượng lấy cảm hứng
+từ những vị thần gió và sấm sét,
+thích hợp với cung điện trên trời,
+và vì chúng được thiết kế theo Bowser,
+kẻ thống trị vương quốc này, nên chúng còn là
+lời răn đe cho kẻ địch toàn cõi.
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents03_Snow
+Sự kiện thể thao duy nhất ở đây là
+Giải đua bóng nảy. Chỉ người Shiveria
+là được phép tham gia, nhưng nếu bạn
+xem qua rồi thì sẽ hiểu tại sao
+không ai khác CÓ THỂ tham dự được.
+Chỉ sự cứng cáp của họ thì mới sống sót
+qua nổi một cuộc đua dựa trên việc
+nảy nảy dữ dội qua đường đua
+và va đập vào nhau.
+Hãy chắc chắn xem thử khi bạn có cơ hội nhé!
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents03_Special1
+Dù không được đặc biệt chú ý, nhưng
+Rango là một thành viên quý giá
+của nhóm Broodals, lúc nào hắn cũng
+vượt qua được hết.
+Chủ nhân của chiếc nón nảy boomerang,
+hắn có thể ném thẳng lẫn vòng mà vẫn
+giữ được đường bay một cách siêu nhiên.
+Mặt khác, thỉnh thoảng hắn lại
+đờ ra một chút và trông bối rối hết sức.
+Đây là cơ hội để phản công đấy!
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents03_Special2
+Toà nhà khổng lồ này toạ lạc ngay
+Khe nứt Culmina. Nếu nhìn kỹ, thì
+có vẻ như nó hao hao Toà thị chính
+thành phố New Donk.
+Có người nghĩ nó dựa trên đó thật.
+Theo các nhà nghiên cứu,
+nó hẳn là một trong các tàn dư cuối cùng
+của nền văn minh từng thịnh vương
+trên cung trăng. Nhưng với quá ít chứng cứ,
+giả thuyết này vẫn chưa tin được.
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents03_Waterfall
+Không phải một vách đá tầm thường,
+kiến trúc này được chạm khắc ròng rã
+trong suốt nhiều năm bởi ai đó.
+Phần tường được cấu tạo bởi hầu hết
+là hoá thạch, các chứng cứ cho thấy
+nó đã bị vỡ nhiều lần, gợi ý việc
+có gì đó được chôn giấu bên trong.
+Các du khách được khuyến khích
+khám phá bí ẩn xung quanh
+Lá chắn vĩ đại, nếu họ dám.
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents04_Attack
+Người ta nghĩ rằng bệ thờ này
+được xây nên để vương quốc cũ giao tiếp
+với (hoặc là đối đầu) một thứ gì đó.
+Là bệ thờ duy nhất ở đây,
+và các học giả đã luôn háo hức
+muốn tìm hiểu mục đích của nó.
+Nó được cho là có hình dạng đặc biệt.
+Ý kiến rằng nó được dùng để sạc điện
+đã bị bác bỏ. Giả thiết mới là
+nó được dựng lên để triệu hồi
+thứ gì đó xuống rồi mới kềm hãm sấm sét lại.
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents04_Cap
+Những cái đèn độc đáo này
+chỉ xuất hiện ở Bonneton.
+Vì khu vực trên thường bị tối đen lại
+khi mặt trăng ấn sau mây,
+đèn được thiết kế để bật lên
+bằng một cái xoay nhẹ đơn giản.
+Thiết kế tinh tế của những cây cột đèn này
+thu hút rất nhiều du khách,
+Trông chúng càng đẹp hơn khi được thắp sáng,
+vậy nên hãy thử xoay mấy cái mà bạn thấy nhé.
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents04_City
+Cư dân New Donk đã quá quen thuộc
+với các công trường và việc xây mới.
+Lúc nào cũng có dự án ở dưới mặt đất,
+trên nóc và bên trong các toà nhà cả,
+vậy nên đường dây năng lượng
+không bao giờ bị tháo xuống-
+chúng chạy khắp phố.
+
+Những khách vãng lai không quen
+nên cẩn thận với các cần cẩu,
+giàn giáo và nắp cống rải rác khắp nơi.
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents04_Clash
+Mục đích của những phế tích nằm
+rải rác khắp đảo vẫn còn là ẩn số.
+Những dấu vết vụ nổ trên chúng
+CÓ THỂ cho thấy một vị trí
+với khả năng chịu đựng va chạm mạnh,
+Người xây rõ ràng có tài xây dựng
+với đá, vì các công trình này
+vẫn còn hoạt động và di chuyển được,
+có lẽ là nhiều thế kỷ sau khi
+người tạo ra chúng biến mất.
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents04_Cloud
+Các nhà nghiên cứu đến giờ vẫn còn
+sững sờ trước chiếc vòm mây nơi đây.
+Có giả thiết cho rằng nó là một loại
+kiến trúc nối thẳng với mặt trăng.
+Vài chứng cứ đề xuất việc chiếc vòm
+đã hút Đá mặt trăng của vương quốc
+này từ một vị trí cụ thể trên cung trăng.
+
+Điều chắc chắn duy nhất chính là
+Vương quốc mây sẽ còn tiếp tục
+khơi niềm hứng thú trong nhiều năm mới.
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents04_Forest
+Nó không xuất hiện trong tour tham quan,
+nhưng có một khu vực không có
+bàn tay máy móc của Vườn hơi nước
+chạm đến. Nơi đây cây cối um tùm,
+ít khi nắng lọt qua được.
+Các Thợ làm vườn hơi nước không nói
+về nó, nhưng có lời đồn rằng
+họ không khuyến khích đi đến nơi đây
+vì mối nguy hiểm
+từ các sinh vật khổng lồ gọi nó là nhà.
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents04_Lake
+Sinh vật dịu dàng này dành cả ngày
+để thanh tao bơi lội tại Hồ Lamode.
+Nếu bạn tự tin với tài bơi lặn,
+hãy thử bơi kế bên xem.
+Có thể sẽ tạo nên nhiều kỷ niệm đẹp đấy.
+
+Dù có thể sống được
+trong bất kỳ môi trường nước nào,
+vài người có nghe Dorrie phàn nàn
+việc cái hồ quá bé. Hãy để ý đồ lưu niệm
+chủ đề Dorrie được ưa chuộng nhé!
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents04_Lava
+Tảng thịt khổng lồ dùng trong
+Món hầm tuyệt hảo được bọc
+bởi một lớp muối dày rồi đem phơi
+trên mỏm đá cao gần núi lửa.
+Thịt phơi trên dung nham, được gió thổi mát,
+là quy trình quan trọng
+để tạo nên hương vị nền tảng.
+Nếu đến trước Lễ hội nấu ăn,
+thì hãy nhớ chớp lấy cơ hội để ghé thăm
+và tham quan tảng thịt
+nằm chễm chệ trước khi vào nồi.
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents04_Moon
+Chúng ta đã nghe nhiều câu chuyện
+về hệ thống hang động rộng lớn
+bên dưới mặt trăng. Có một lối đi thẳng vào
+lòng mặt trăng khá dễ tiếp cận, nhưng
+phía trong nghe có vẻ nguy hiểm.
+
+Mặt khác, có vô số truyện kể
+về những khám phá thú vị
+và bí ẩn đang chờ đợi, nên có vẻ
+là đáng tìm hiểu thử đấy. Tuy nhiên,
+hãy nhớ sửa soạn rồi mới đi nhé!
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents04_Peach
+Ngay cả Vương quốc nấm yên bình
+cũng có những khu vực nguy hiểm.
+Khu rừng này ban đầu là để trồng nấm,
+nhưng khi nấm mọc lên thì
+một lượng lớn Goomba hoang dã
+cũng kéo tới sinh sống.
+Dù được biết đến như Rừng Goomba,
+nó vẫn là một nơi đẹp để tản bộ,
+vậy nên nếu bạn không e dè
+những sinh vật đáng sợ này, thì tại sao
+không đi dạo một vòng thử?
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents04_Sea
+Cách xa bãi biển một quãng
+có một bể nước nóng ngoài trời tự nhiên.
+Với tầm nhìn phóng ra biển,
+nó đã trở nên phổ biến với các du khách.
+Suối này được hình thành
+bởi hoạt động của núi lửa dưới đáy biển,
+nghe đồn là có nhiều công dụng trị liệu.
+Hãy thử ngâm mình,
+và chúng tôi đảm bảo bạn sẽ thích mê ghê.
+Đây cũng là chút giải khuây
+khỏi khu nghỉ mát hiện đại.
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents04_Sky
+Bao quanh nội thành là khoảnh sân
+thứ hai và thứ ba. Sân thứ hai
+đặc biệt kiên cố với nhiều khẩu pháo
+để đẩy lùi những kẻ xâm lược.
+Đạn pháo thường lăn long lóc trên mặt đất,
+và nhiều du khách bị vấp té
+khi cố né chúng. Truyền thuyết kể lại,
+những kẻ xâm lăng chống đạn pháo
+bằng thương, nhưng người phàm trần
+nào có thể mơ làm được,
+nên là chớ có đứng gần quá đấy!
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents04_Snow
+Ngoài đua ra, người Shiveria còn được
+biết đến với những chiếc bánh tinh sảo.
+Đặc biệt là Ổ bánh băng giá, vô cùng
+phổ biến trong các đám cưới.
+Theo truyền thống, chỉ bô lão Shiveria
+thì mới được làm loại bánh siêu phàm này.
+Còn nữa, chúng được đặc biệt nướng
+để làm phần thưởng cho Giải đua nảy bóng,
+nên cách duy nhất để có nó
+là thuyết phục người thắng cuộc
+cho bạn ăn ké thôi.
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents04_Special1
+Thành viên khó đoán nhất của Broodals,
+Hariet thường được nhìn thấy
+ném bom bằng tóc mình.
+Khi bom tự chế của cô ta phát nổ,
+chúng để lại một biển lửa trên mặt đất.
+Thế nên, hãy cố đẩy chúng đi trước
+khi chúng kịp nổ nhé. Dù việc chất đầy
+bom trong nón nghe nguy hiểm, nhưng
+Hariet rất xảo quyệt và có cả kho bom
+trong người đấy. Hãy cẩn thận!
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents04_Special2
+Đây là đường ống duy nhất liên kết
+với bên trong lòng mặt trăng.
+Nếu tìm thấy, chúng tôi không khuyến khích
+nhảy vào. Thứ chờ đợi là một thử thách
+khắc nghiệt xứng danh Khe nứt Culmina.
+
+Dĩ nhiên, nếu bạn tự tin với năng lực
+của mình như một nhà du hành
+đã kinh qua mọi thứ trên thế giới rồi,
+thì hãy thử đi! Làm được, và các nhà du hành
+khắp thế giới sẽ ca tụng bạn.
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents04_Waterfall
+Điều lớn nhất khiến du khách e dè
+khu vực này là vì khủng long vẫn
+còn sống ở đây. Nhiều người
+sẵn sàng đặt mình vào nguy hiểm để
+được thấy loài bò sát thiên cổ này.
+
+T-Rex, loài đáng sợ nhất trong tất cả,
+có thể đập nát cả tảng đá
+chỉ bằng một húc. Mặt khác, hầu hết
+mọi người không nhận ra
+chúng ngủ nhiều tới cỡ nào.
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents05_Cap
+Cây cầu kết nối Quảng trường trung tâm
+với Tháp mũ chóp được xây
+cho trường hợp khẩn cấp. Nếu điều này xảy ra
+khi bạn đang tham quan, chớ sợ hãi-
+Cứ dùng công tắc để khôi phục cây cầu.
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents05_Cloud
+Công cuộc điều tra đã kết thúc
+và gặt hái được nhiều sự thật
+không thể tranh cãi. Nhưng phần mây
+rơi ra tựa cánh hoa khiến nó trở thành
+một nơi đẹp tựa trong mơ mà bạn từng đến.
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents05_Forest
+Hãy đảm bảo thử qua
+thệ thống đi lại gọi là Đường hoa nhé.
+Bạn sẽ trầm trồ trước thảm thực vật mọc
+trên những cây cầu tạm đấy. Nhớ cẩn thận
+bước chân - Không có tay vịnh đâu.
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents05_Lava
+Nhất định nhớ ghé thăm Quảng trường Peronza
+để được chào đón nhiệt tình nhé.
+Một khi chìm trong mớ nguyên liệu
+sặc sỡ và ngon lành, cùng mùi hương thơm nực,
+bạn sẽ khó lòng muốn rời đi.
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents05_Moon
+Thế giới của chúng tôi khi nhìn
+từ Sảnh cưới là một trải nghiệm
+ai ai cũng cần thử qua một lần trong đời.
+Với hành tinh làm chứng nhân,
+hiển nhiên đám cưới được tổ chức ở đây rồi.
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents05_Peach
+Cái hồ duy nhất ở sân lâu đài
+với thác nước nhỏ xinh xắn
+là một địa điểm tham quan nổi tiếng.
+Hồ được tự nhiên hình thành, nhưng
+vài người bảo hình dáng nó quen lắm. Hừm...
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents05_Sand
+Có một vị trí để làm mát
+cho trái tim khô cằn héo úa của bạn,
+với cây xanh và nước để bạn quên rằng
+mình đang trên sa mạc. Với cá và chim muôn
+phong phú, thật đáng để ghé qua.
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents05_Snow
+Ẩn mình trong những khe nứt
+là các Bitefrost. Sinh vật này di chuyển
+qua băng tuyết, xuống dưới chân con mồi
+rồi nhảy lên cắn. Nhớ cẩn thận đấy!
+(và hãy biết nhảy nữa).
+
+@@ SystemMessage/StageMapMessage.msbt|TxtContents05_Special1
+Xoay mình trong lúc phun độc
+trên diện tích lớn, Spewart là tên
+ít tinh tế nhất nhóm Broodals.
+Nhưng hắn cũng có khiếu nghệ thuật
+ít ai ngờ đến, phun độc tựa vẽ tranh vậy.
+
+@@ SystemMessage/TimeBalloon.msbt|TimeBalloon_07
+{a}Anh chơi Thế giới Bong Bóng bằng cách
+giấu và tìm bong bóng! 
+===
+{a}Đầu tiên, em sẽ cho anh thấy cách để Tìm nó.
+Hãy thử tìm bong bóng mà em đã giấu đi!
+
+@@ SystemMessage/TimeBalloon.msbt|TimeBalloon_13
+{a}Được thôi, ta đổi gió một chút nào!{a}
+Anh muốn tìm bong bóng nào?
+
+@@ SystemMessage/TimeBalloon.msbt|TimeBalloon_35
+{a}Rồi, ta hãy đi tìm nó nào!{a}
+Anh muốn tìm bong bóng nào?
+
+@@ SystemMessage/TimeBalloon.msbt|TimeBalloon_60
+{a}Anh đã giấu bong bóng ở đây rồi.
+Cái đó sẽ biến mất nếu bạn chơi trò Giấu nó.
+Anh có muốn chơi lại lần nữa không?
+
+@@ SystemMessage/TimeBalloon.msbt|TimeBalloon_Bonus_World_Announce
+{a}Ồ! Tới đúng lúc lắm!
+===
+{a}Em đang chạy một chương trình đặc biệt
+ở ngay {v} đây!
+Anh sẽ cần {i} xu để chơi đó!
+
+@@ SystemMessage/TimeBalloon.msbt|TimeBalloon_ClassicCostume
+{a}Này...
+Em đã nhìn thấy bộ đồ đó trước đây rồi thì phải...?
+===
+{a}Dù sao thì, bảnh đó, anh trai!
+
+@@ SystemMessage/TimeBalloon.msbt|TimeBalloon_EndTutorial
+{a}OK, muốn chơi trò Tìm nó
+và thử tìm bong bóng của mọi người chứ?
+
+@@ SystemMessage/TimeBalloon.msbt|TimeBalloon_EndTutorialCommon
+{a}Hy vọng bạn thích Thế giới Bong Bóng.
+Em nghĩ chơi kiểu nào thì cũng vui hết!
+===
+{a}Và có lẽ anh sẽ kiếm được cả tấn xu {i} nữa
+nếu giỏi trò Tìm nó và Giấu nó đó.
+
+@@ SystemMessage/TimeBalloon.msbt|TimeBalloon_End_Confirm_Combo
+{a}Anh đã chơi xong trò Tìm nó {v} lần
+liên tục rồi.
+===
+{a}Anh sẽ mất chuỗi thưởng nếu nghỉ bây giờ.
+Anh thật sự muốn nghỉ chứ?
+
+@@ SystemMessage/TimeBalloon.msbt|TimeBalloon_ExplainFirstTime
+{a}Này, anh trai! Anh đã cứu được {i} Công chúa Peach
+rồi hử?{a} Tự hào ghê á!
+===
+{a}Nhưng đủ rồi.{a} Cầm lấy này.
+Em đã nghĩ ra được một trò mới.
+Em gọi nó là. Thế giới Bong Bóng.
+
+@@ SystemMessage/TimeBalloon.msbt|TimeBalloon_ExplainPut
+{a}Anh có {c}{v} giây{/c}
+để giấu bong bóng. Hãy tìm chỗ tốt nhất có thể.
+===
+{a}Trò Giấu nó sẽ bắt đầu
+sau khi anh rời khỏi khu vực bắt đầu.
+
+@@ SystemMessage/TimeBalloon.msbt|TimeBalloon_ExplainPut_Tutorial
+{a}Giới hạn thời gian là {v} giây.
+Giấu bong bóng may mắn nhé!
+===
+{a}Anh mất bao lâu để giấu bóng cũng ảnh hưởng
+đến người khác phải tìm nó trong bao lâu.
+===
+{a}Anh có thể thong thả và đem giấu đi
+hoặc là giấu thiệt nhanh.
+Hãy dùng thời gian thông minh vào!
+===
+{a}OMột khi anh rời khỏi khu vực bắt đầu
+thì trò Giấu nó của Thế giới Bong Bóng sẽ bắt đầu!
+
+@@ SystemMessage/TimeBalloon.msbt|TimeBalloon_FindExplain
+{a}Anh sẽ có {c}{v} giây
+{/c}để tìm bong bóng và chích bể nó.
+===
+{a}Một khi anh rời khỏi khu vực bắt đầu...
+Trò Tìm nó sẽ bắt đầu!
+
+@@ SystemMessage/TimeBalloon.msbt|TimeBalloon_FindTutorialEnd
+{a}Lần này em đã giấu bong bóng đi,
+nhưng khi chơi thật thì người chơi
+trên khắp thế giới sẽ giấu bong bóng đấy!
+===
+{a}Ồ với lại, khi anh chơi Tìm nó thật.
+Thì em sẽ lấy vài {i} xu từ anh đấy.
+Xin lỗi nhé.
+===
+{a}Anh có để ý không?
+Với mỗi {v} {i} xu anh thu được,
+anh sẽ có thêm một giây cộng vào vòng đó.
+===
+{a}Cả trò Tìm nó và Giấu nó đều vậy luôn,
+nên ghi nhớ đấy.
+===
+{a}OK, {a}Ta hãy thử Giấu nó nào!
+
+@@ SystemMessage/TimeBalloon.msbt|TimeBalloon_GetCoin
+{a}Rồi!
+Ai đó đã tìm thấy bong bóng của anh, anh trai!
+Thế nghĩa là anh sẽ có {v} {i} xu!
+
+@@ SystemMessage/TimeBalloon.msbt|TimeBalloon_Kids
+{a}Để cho anh biết,
+là Chế độ hỗ trợ sẽ không được kích hoạt
+trong lúc chơi Thế giới Bong Bóng đâu.
+
+@@ SystemMessage/TimeBalloon.msbt|TimeBalloon_PlayerRankUp
+{a}Chúc mừng! Hạng {i} của anh
+đã tăng lên. Anh nhận được {v} {i} xu!
+
+@@ SystemMessage/TimeBalloon.msbt|TimeBalloon_PlayerRankUp2
+{a}Thăng {i} hạng
+nghĩa là anh sẽ có thêm {i} xu.
+===
+{a}Nên hãy tiếp tục chơi Thế giới Bong Bóng nhé!
+
+@@ SystemMessage/TimeBalloon.msbt|TimeBalloon_PlayerRankUp3
+{a}Ngoài sức tưởng tượng luôn á, người anh em!
+Anh đã đạt {i} hạng cao nhất luôn rồi!
+===
+{a}Cảm ơn vì đã chơi trò của em nhiều nhé.
+Có ý nghĩa với em lắm!
+Giờ thì, anh sẽ tiếp tục chơi. phải không?
+
+@@ SystemMessage/TimeBalloon.msbt|TimeBalloon_PrivacyPolicyAgreement
+{a}Thế giới Bong Bóng là trò chơi
+mà anh tìm bong bóng được giấu
+bởi những người trên khắp thế giới!
+===
+{a}Ồ, anh nên biết là nếu anh chơi
+thì điểm cao nhất, biệt danh và biểu tượng đại diện
+sẽ xuất hiện trong trò chơi của người khác đấy.
+===
+{a}Anh muốn kết nối vào mạng không
+và chơi Thế giới Bong Bóng không?
+
+@@ SystemMessage/TimeBalloon.msbt|TimeBalloon_PutEnd
+{a}Anh không thể để bong bóng ở đây,
+nên chúng ta sẽ đặt gần nó nhất có thể, được chứ?
+
+@@ SystemMessage/TimeBalloon.msbt|TimeBalloon_PutTutorial
+{a}Anh sẽ làm người giấu bong bóng
+trong trò Giấu nó, người anh em ạ-
+Và người chơi trên khắp thế giới sẽ đi tìm nó!
+===
+{a}Anh sẽ cót {i} xu cho mỗi người chơi cho đến khi...
+Ai đó cuối cùng cũng tìm ra và chích bể. Hay hén?
+
+@@ SystemMessage/TimeBalloon.msbt|TimeBalloon_Start
+{a}Này, anh có muốn kết nối với mạng
+và chơi Thế giới Bong Bóng không?
+
+@@ SystemMessage/TimeBalloonNotice.msbt|PlayedBalloon
+Người ta đã tìm thấy bong bóng
+mà bạn giấu lần thứ {v} !
+Bạn thắng {v} {i} xu.
+
+@@ SystemMessage/TokimekiMayor.msbt|MayorNpc_Introduction
+{a}Tôi đợi bạn mãi, Mario ạ.
+===
+{a}Tất chả chúng tôi đều đã nghe qua về chiến tích của bạn
+ở Vương quốc mặt trăng rồi. Anh hùng của anh hùng mà.
+===
+{a}Bạn đã tiến xa thật đấy từ lần đầu tiên ta gặp nhau.
+Tôi tự hỏi liệu bạn có muốn tìm hiểu một chút
+về tôi không. Kiểu như đố vui chăng hạn?
+
+@@ SystemMessage/TokimekiMayor.msbt|MayorNpc_PresentCorrect
+{a}Tôi có thể thấy là bạn mang theo thứ gì đó trong tay...{a}
+Phải một chiếc túi xách không? Dễ thương quá!
+
+@@ SystemMessage/TokimekiMayor.msbt|MayorNpc_Q01_Response2
+{a}Trông tôi như vậy với bạn sao?{a}
+Tôi cho là thế cũng không tệ,
+nhưng vẫn chưa phải là câu trả lời đâu.
+
+@@ SystemMessage/TokimekiMayor.msbt|MayorNpc_Q03_Response1
+{a}Túi xách của tôi ư?
+Tôi làm mất nó lâu rồi, xui thật đấy.
+
+@@ SystemMessage/TokimekiMayor.msbt|MayorNpc_Q04_Response3
+{a}Thật ra thì tôi vừa mới ở đó đấy,
+nên nhất định sẽ đi đâu đó khác tiếp theo.
+
+@@ SystemMessage/TokimekiMayor.msbt|MayorNpc_Q05_Response2
+{a}Nghe hơi đắng nhỉ-
+Chắc hẳn không phải thứ tôi thích rồi.
+
+@@ SystemMessage/TokimekiMayor.msbt|MayorNpc_Q05_Response3
+{a}Gần trúng đấy!
+Đó là món mà tôi đã hồi tối hôm qua!
+
+@@ SystemMessage/TokimekiMayor.msbt|MayorNpc_Q08_Question
+{a}Đây đây...{a}
+Câu hỏi:
+===
+{a}Đâu trong số những việc này
+mà tôi thật sự đã làm?
+
+@@ SystemMessage/TokimekiMayor.msbt|MayorNpc_Q08_Response2
+{a}Một bộ đồ con chồn ư? Không hề!
+Ai đời lại muốn mặc một thứ như thế chứ?
+
+@@ SystemMessage/TokimekiMayor.msbt|MayorNpc_Q10_Response1
+{a}Không.
+Cả máy móc và tôi đều ghét nhau hết.
+
+@@ SystemMessage/Tutorial.msbt|CapStepDiveJump_Explain
+{a}Mẹo di chuyển:
+Phóng tới
+===
+{a}Nhảy và ném nón,
+khi đang ở trên không, nhấn {i} và giữ {i}.
+===
+{a}Nếu bạn làm được, thì bạn sẽ phóng
+thằng đến nón mình và nảy cực xa!
+
+@@ SystemMessage/Tutorial.msbt|CapStepJump_Explain
+{a}Mẹo di chuyển:
+Nhảy lên nón
+===
+{a}Nhấn giữ {i} sau khi ném nón
+và nón của bạn sẽ xoay tại chỗ một lúc.
+===
+{a}Chạy đến cái nón đó,
+và bạn sẽ nảy được lên nó!
+
+@@ SystemMessage/Tutorial.msbt|CapThrowHold_Explain
+{a}Mẹo di chuyển:
+Ném & giữ tại chỗ
+===
+{a}Muốn phá vỡ một đống thùng
+hay đánh vào Khối? nhiều lần?
+===
+{a}Chỉ cần nhấn và giữ {i} để thực hiện một cú
+Ném & giữ tại chỗ. Nón sẽ
+ở nguyên tại đó một chút và tiếp tục xoay!
+
+@@ SystemMessage/Tutorial.msbt|CapThrowSpiral_Explain
+{a}Mẹo di chuyển:
+Ném xoay
+===
+{a}Khi bạn bị đối phương bao vây và chỉ muốn
+có cách nào để tấn công chúng được cùng một lúc...
+===
+{a}hãy vẫy {i} sang bên hông để ném xoay.
+Chiếc nón sẽ xoay quanh bạn!
+
+@@ SystemMessage/Tutorial.msbt|Climb_Explain
+{a}Mẹo di chuyển:
+Nhảy leo tường
+===
+{a}Nhảy về phía một bức tường, khi chạm chân vào nó, nhấn {i} để nhảy bật khỏi nó.
+===
+{a}Bạn có thể nhấn {i} lần nữa
+khi gặp một bức tường đối diện, và tiếp tục
+nhảy qua nhảy lại để leo lên nơi cao hơn.
+
+@@ SystemMessage/Tutorial.msbt|Squat_Explain
+{a}Mẹo di chuyển:
+Khuỵ xuống
+===
+{a}Khi bạn thấy điều gì đó thú vị
+mà không với tới được, mà trần nhà thì quá thấp
+để vào đó theo cách bình thường....
+===
+{a}hãy nhấn {i} để khuỵ gối xuống. Thế này thì vẫn đi được đó.
+
+@@ SystemMessage/Tutorial.msbt|TripleJump_Explain
+{a}Mẹo di chuyển:
+Nhảy ba lần
+===
+{a}Khi bạn đang chạy mà muốn nhảy cực cao,
+thì hãy canh thời gian chuẩn xác
+để nhảy ba lần luôn!
+===
+{a}Lần nhảy thứ 3 của bạn trong chuỗi nhảy
+sẽ phóng bạn đi cực kì cao!
+Nên là hãy nhảy, bước và nhảy theo nhịp nhé!
+
+@@ SystemMessage/Tutorial.msbt|TurnJump_Explain
+{a}Mẹo di chuyển:
+Lộn sang bên hông
+===
+{a}Nhanh chóng quay về phía đối diện
+rồi nhảy để lộn sang bên hông.
+===
+{a}Bạn sẽ phải dùng hết đà chạy
+để lộn lại thiệt cao vào không trung.
+
+@@ SystemMessage/WindowRestRsv.msbt|WindowRest_RestMenu
+Có lẽ là đã đến lúc để nghỉ ngơi rồi
+trước khi bạn thấy mệt.
+
+@@ SystemMessage/WindowRestRsv.msbt|WindowRest_RestStage
+Có lẽ là đã đến lúc để nghỉ ngơi rồi
+trước khi bạn thấy mệt.
+{a}{i} Bạn có thể thoát từ menu.{a}
+
+@@ SystemMessage/WorldMap.msbt|SelectWorld
+{a}Ố ồ- Chúng ta gặp một ngã ba đường rồi!
+{a}{a}Cậu nghĩ{i} Bowser
+đã đến vương quốc nào nhỉ?
+
+@@ SystemMessage/WorldMap.msbt|UnlockWorld_City
+{a}Chúng ta giờ đã có đủ năng lượng
+để đến Vương quốc đô thị rồi!{a}
+{a}Tới lúc băng qua đại dương bao la đó thôi!
+
+@@ SystemMessage/WorldMap.msbt|UnlockWorld_Moon
+{a}{i} Bowser sẽ không thoát nổi đâu!
+{a}{a}Chúng ta sẽ đuổi theo hắn
+lên tận Vương quốc Mặt Trăng luôn!
+===
+{a}Coi nào! {a}Ta hãy đi cứu {i} {i} hai người họ thôi!
+
+@@ SystemMessage/WorldMap.msbt|UnlockWorld_Sand
+{a}Chúng ta đã có đủ nhiên liệu
+để đến Vương quốc cát rồi.{a}
+{a}Đi cứu hai người {i} {i} họ nào!
+===
+{a}Sao cậu không cầm lái đi?{a}
+{a}Chỉ cần chọn Vương quốc cát rồi nhấn {i},
+là ta xuất phát luôn!
+
+@@ SystemMessage/WorldTravelingNpc.msbt|CityWorld0_00
+Xin chảo, xin chào! Lại là bạn nữa ư!{a}
+Chúng ta đã gặp nhau ở Vương quốc cát.
+Nhớ không? Hay quên rồi?
+===
+Dù gì thì gặp bạn cũng tốt đó.
+Cái hay nhất của chu du là những con người ta gặp được!{a}
+Một món quà cho bạn nè, anh bạn!
+
+@@ SystemMessage/WorldTravelingNpc.msbt|CityWorld1_01
+{a}Không vấn đề gì. Tôi sẽ mang bạn đến đó ngay thôi.
+Nhưng để đi xin chữ ký bà thị trưởng
+đã rồi mình đi.
+
+@@ SystemMessage/WorldTravelingNpc.msbt|Last_00
+Này này! Chào mừng bạn đã trở lại!{a}
+Ai mà ngờ nổi là tôi sẽ gặp bạn ở đây cơ chứ,
+gặp rồi xong gặp nữa? Ghê ha.
+===
+Tôi yêu nhà mình. Không đâu tốt hơn!
+Không đâu thân thiện hơn! Nhưng vẫn thật vui khi được
+gặp bạn ở đủ chỗ hết. Một món quà cho bạn này.
+
+@@ SystemMessage/WorldTravelingNpc.msbt|LavaWorld1_00
+Còn chỗ nào cao hơn chỗ này được chứ?{a}
+Ý tôi là, đỉnh của chóp, cao tận trời mây,
+và có lẽ... và hơn cả thế nữa luôn!
+
+@@ SystemMessage/WorldTravelingNpc.msbt|PeachWorld0_00
+Tôi không nên bất ngờ nữa. Nhưng mà có đấy!
+Là bạn!{a} Nhớ cái hồi
+chúng ta gặp nhau ở Vương quốc cát không?
+===
+Tôi yêu nơi này. Nhẹ nhàng. Thanh bình. A...
+Làm tôi muốn nghỉ ngơi đi...{a}
+Hay ít ra thì, tặng bạn NÀY!
+
+@@ SystemMessage/WorldTravelingNpc.msbt|PeachWorld1_01
+{a}Rất sẵn lòng, anh bạn ạ.
+Tôi sẽ mang bạn trở về nhà sớm nhất có thể.
+Để tôi đi nạp chất chống đông cho xe đã.
+
+@@ SystemMessage/WorldTravelingNpc.msbt|WaterfallWorld1_00
+Tôi đang sẵn bụng để ăn gì đó đây! Cái gì ngon ngon!
+Đã miệng! Nhiều nữa!{a}
+Biết chỗ nào như vậy không?
+
+@@ SystemMessage/WorldTravelingPeach.msbt|FirstTalk
+{a}Ôi, {i} Mario!{a} {a}Thật vui khi thấy cậu
+vẫn còn chu du khắp nơi!
+===
+{a}{i} Tiara và tớ đã quyết định
+sẽ đi vòng quanh thế giới đó.
+===
+{a}Sẽ thật tuyệt làm sao khi được chiêm ngưỡng
+những nơi bọn tớ đã "bị ghé thăm" trước đây.
+
+@@ SystemMessage/WorldTravelingPeach.msbt|ForestHint
+{a}Tớ đang nghĩ đến cái nơi
+có thật nhiều đồng hoa xinh đẹp...
+Muốn nhìn thấy chúng lại lần nữa quá đi.
+
+@@ SystemMessage/WorldTravelingPeach.msbt|LakeHint
+{a}Tớ tự hỏi cư dân ở thị trấn dưới nước kia
+sinh hoạt như thế nào...
+Có lẽ là tớ nên đi hỏi họ nhỉ!
+
+@@ SystemMessage/WorldTravelingPeach.msbt|PeachHint
+{a}Tớ vắng mặt khá lâu rồi nhỉ...
+Tớ nên trở về
+trước khi mọi người bắt đầu lo lắng thôi.
+
+@@ SystemMessage/WorldTravelingPeach.msbt|PeachMessage
+{a}Chuyến du ngoạn của tớ cùng {i} Tiara đã rất tuyệt vời—
+nhiều kỷ niệm làm sao!
+===
+{a}Và tớ đã nhận ra một điều rằng...
+===
+{a}Thật quan trọng khi được thấy những điều mới lạ
+và trò chuyện với nhiều người khác nhau...
+===
+{a}Và rằng dù bạn có đang ở vương quốc nào,
+thì nụ cười của họ vẫn thật toả sáng!
+===
+{a}Chúng ta phải làm những gì có thể trong đời mình
+để mang lại càng nhiều nụ cười
+trên nhiều gương mặt càng tốt!
+===
+{a}So Tớ đã quyết định mời mọi người
+từ từ khắp nơi trên thế giới về lâu đài!
+
+@@ SystemMessage/WorldTravelingPeach.msbt|PeachMessage3
+{a}Cậu vẫn còn trên hành trình của mình,
+phải không {i} Mario? {i} Cappy?
+{a}Chúc may mắn ở ngoài đó nhé!
+
+@@ SystemMessage/WorldTravelingPeach.msbt|SeaHint
+{a}Cậu có biết tớ đang nghĩ tới điều gì không?
+Mùi của đại dương!
+Có lẽ tớ nên ghé thăm...
+
+@@ SystemMessage/WorldTravelingPeach.msbt|SkyHint
+{a}Lâu đài đó...
+Đây sẽ là dịp tốt để cuối cùng tớ cũng
+đến đấy một cách tự nguyện!
+
+@@ SystemMessage/WorldTravelingPeach.msbt|SnowHint
+{a}Vương quốc với quá trời tuyết xem ra là
+một nơi vui vui để nghỉ mát nhỉ.
+Người dân cũng rất nhộn nhịp nữa!
+
+@@ StageMessage/AnimalChaseExStage.msbt|Talk_obj936
+Tôi đã xây một nơi hoàn hảo để nuôi cừu!
+Giờ thì tôi phải đưa nó ra đó...
+===
+Hmm... Tôi không biết cách nào để di chuyển nó cả.
+Tôi không phải tay chăn cừu giỏi cho lắm!
+
+@@ StageMessage/CapWorldHomeStage.msbt|RunAwayNpcIntroSerif_obj2738
+{a}Tôi đang bảo vệ {i} Mặt trăng năng lượng.
+Tôi không sợ thứ gì hết! Ngay cả bọn Paragoomba!
+
+@@ StageMessage/CapWorldHomeStage.msbt|TalkMessageInfoPoint_obj2250
+{a}Nó ở đâu nhỉ?
+{a}{a}Có phải bên dưới Mớ thùng gỗ kia?
+
+@@ StageMessage/CapWorldHomeStage.msbt|TalkMessageInfoPoint_obj2259
+{a}Cũng chẳng có ở đây nữa!
+{a}{a}Có lẽ là ở trên định của ngọn đồi to nhất?
+
+@@ StageMessage/CapWorldHomeStage.msbt|TalkMessageInfoPoint_obj2269
+{a} {i} Hòn đá mặt trăng may mắn của tớ
+vẫn còn ở đó! Tạ ơn trời đất!
+
+@@ StageMessage/CapWorldHomeStage.msbt|Talk_obj1686
+{a}Tôi có thể thấy bọn quái vật lâu la của {i}
+từ đây, nhưng tất cả những gì tôi có thể làm
+là lơ lửng trong bất lực và chứng kiến!
+
+@@ StageMessage/CapWorldHomeStage.msbt|WaitBalloon_obj1183
+{a}Những ngày tồi tệ lúc nào chả có,
+nhưng bạn phải tiếp tục giữ mình cứng cỏi!
+
+@@ StageMessage/CapWorldHomeStage.msbt|WaitBalloon_obj2227
+{a}Phiền ghê! Tôi cho là mình phải
+tiến hành sửa con thuyền hư hỏng này đã...
+
+@@ StageMessage/CapWorldHomeStage.msbt|WaitBalloon_obj2236
+{a}Chào mừng đã trở lại!
+Chúng tôi vẫn dõi theo hành trình của bạn.
+
+@@ StageMessage/CapWorldHomeStage.msbt|WaitBalloon_obj2242
+{a}Tôi tự hỏi liệu bắt giữ các sinh vật
+sẽ trở thành một việc "ngầu"...
+
+@@ StageMessage/CityPeopleRoadStage.msbt|Talk_obj1378
+{a}Làm sao mà bạn tìm được tôi?
+Tôi đã rẽ ngược lại và các thứ!
+===
+{a}Bạn sẽ cầm lấy thứ này
+và vờ như không tìm thấy tôi nhé?
+
+@@ StageMessage/CityWorldHomeStage.msbt|After_obj14344
+{a}ITôi nghĩ mình sẽ ở với quý ông này
+và đi ngắm cảnh một chút.
+
+@@ StageMessage/CityWorldHomeStage.msbt|NgAll_obj6480
+{a}Và cũng dễ thấy từ bộ dạng bạn đang mặc
+là bạn chẳng phải thanh tra viên nữa!
+
+@@ StageMessage/CityWorldHomeStage.msbt|Ok_obj6480
+{a}À! Nhìn đồng phục bạn vậy
+thì chắc là vị thanh tra tôi đang chờ rồi!
+
+@@ StageMessage/CityWorldHomeStage.msbt|Talk2_obj5742
+{a}Tôi cảm thấy như linh hồn
+của bộ điều khiển từ xa nằm trong bạn.
+Hãy bước lên đi.
+
+@@ StageMessage/CityWorldHomeStage.msbt|Talk2_obj9987
+{a}Cả cái tình trạng này trông vô vọng thật đấy
+nếu bạn hỏi tôi.{a} Ngay cả không hỏi cũng vậy.
+
+@@ StageMessage/CityWorldHomeStage.msbt|TalkCommon_obj6480
+{a}Giờ thì, không ai được vào đây cả
+trừ thanh tra xây dựng.
+
+@@ StageMessage/CityWorldHomeStage.msbt|Talk_obj10023
+{a}Nơi này thật tuyệt! Toà nhà cao lớn ở nơi nơi!
+Tôi đã tò mò muốn biết bên trong có gì...
+===
+{a}Hoá ra là có một{i} Mạnh trăng sức mạnh
+trong đó! Hy vọng là bạn thích!
+
+@@ StageMessage/CityWorldHomeStage.msbt|Talk_obj14466
+{a}Tôi du lịch đến đây cùng bạn bè,
+nhưng mà cả hai đều đi đâu mất rồi.
+===
+{a}Hai người đó có sức tập trung bé
+như hạt đậu ấy! Hy vọng họ không
+chạy rong với cặp chân mượn...
+
+@@ StageMessage/CityWorldHomeStage.msbt|Talk_obj7045
+{a}Này, sao hả, bạn hiền? {a}{a}Muốn tìm chữ ký ư?{a}
+Nghe này... Tôi có nghe nói về bạn rồi!
+===
+{a}Bạn đang đi lanh quanh tìm nhạc sĩ
+để chơi cùng thị trưởng {i} trong buổi{a} {c}lễ hộil{/c}!{a}
+Phải chứ?
+===
+{a}Chà, với mức giá thị trưởng bỏ ra, tôi chắc chắn sẽ tham gia!
+{a} {a}Và, ờ thì, bạn biết đó...{a} niềm tự hào của công dân và
+New Donk muôn năm, với các thứ nữa!
+
+@@ StageMessage/CityWorldHomeStage.msbt|Talk_obj9071
+{a}Sao mặt nghiêm trọng vậy, anh bạn?
+===
+{a}Chờ cáiiiiiii coi... {a}{a}Phải, tôi có nghe về bạn rồi.
+Bạn đang trên đường tìm nhạc sĩ cho thị trưởng {i}, phải không?
+===
+{a}Đừng có lo, không cần nói nhiều! Vì công lao của bà ấy cho thành phố! Tôi sẽ đi!
+
+@@ StageMessage/CityWorldHomeStage.msbt|WaitBalloon2_obj10023
+{a}Những cư dân sống ở vương quốc này
+có vẻ như thật sự yêu thích các toà nhà nhỉ!
+
+@@ StageMessage/CityWorldHomeStage.msbt|WaitBalloon_obj13657
+{a}Tôi đã luôn được truyền cảm hứng
+cho các mẫu thiết kế váy mới từ khi đến đây!
+
+@@ StageMessage/CityWorldHomeStage.msbt|WaitBalloon_obj14562
+{a}Thứ gì đó đang diễn ra
+dưới Nhà máy năng lượng gần đây...
+
+@@ StageMessage/CityWorldHomeStage.msbt|WaitBalloon_obj3713
+{a}Mấy thứ {i} Mặt trăng năng lượng
+là một nguồn năng lượng lớn cho đô thị!
+
+@@ StageMessage/CityWorldMainTowerStage.msbt|TalkMessageInfoPoint_obj1454
+{a}Tớ thu thập được thông tin là
+họ vẫn chưa xây lại khu vực này...
+
+@@ StageMessage/ClashWorldHomeStage.msbt|AfterComplete_obj2591
+{a}Mình tự hỏi liệu cửa hàng đó
+sẽ làm ăn được ở đây.
+
+@@ StageMessage/ClashWorldHomeStage.msbt|Talk_obj680
+{a}Xin chào! {a}Ồ, Mario, này!
+Không ngờ được gặp cậu ở đây đấy!
+===
+{a}Đang thám hiểm ư? Không, tôi đến đây để mở một cửa hàng!
+Chỗ này là địa điểm tốt nhất, phải không??
+===
+{a}Bước vào trong đi! Xem thử xem!
+
+@@ StageMessage/CloudWorldHomeStage.msbt|TalkTiara_obj127
+{a}Nơi này trông như một chiếc gối nhỉ!
+Chỗ tuyệt vời để chợp mắt nè.♪
+
+@@ StageMessage/ForestWorldHomeStage.msbt|TalkMessageInfoPoint_obj5153
+{a}Xem ra Đồng hoa bí mật
+ở ngay bên kia này. Sẵn sàng chứ?
+
+@@ StageMessage/ForestWorldHomeStage.msbt|Talk_obj3929
+Nếu triền đồi đó quá dốc cho bạn
+hãy thử gia tăng tốc độ
+của chân bạn với một đoá hoa.
+
+@@ StageMessage/ForestWorldHomeStage.msbt|Talk_obj5179
+{a}Không chắc sao tôi đến đây được nữa, nhưng mà tuyệt lắm! Phong cảnh đẹp và không khí trong lành quá đi!
+===
+{a}0 Ồ, và tôi tìm thấy một {i} Mặt trăng năng lượng này!
+Bạn có thích nó không?
+
+@@ StageMessage/ForestWorldHomeStage.msbt|WaitBalloon_obj3824
+{a}Một vật thể không xác định đã bay qua.
+Hoặc có lẽ là cùng một thứ. Không rõ nữa.
+
+@@ StageMessage/ForestWorldHomeStage.msbt|WaitBalloon_obj5197
+{a}Tôi sẽ tiếp tục tưới cây
+cho đến khi mọi thứ đủ ẩm ướt.
+
+@@ StageMessage/ForestWorldHomeStage.msbt|WaitBalloon_obj6739
+{a}Thiết bị này có thể được dùng
+để bảo vệ những loài hoa nhỏ.
+
+@@ StageMessage/ForestWorldHomeStage.msbt|WaitBalloon_obj7370
+Leo lên đây lâu ghê.
+Nhỉ? Phù!
+
+@@ StageMessage/LakeWorldHomeStage.msbt|Talk_obj289
+{a}Trời thần ơi!{a}{a} Bọn tay sai {i} của tên quái vật ấy
+cứ thế xông vào đây mà không ai mời hết.
+===
+{a}Và chúng đã cướp mất bộ {i} {c}Đầm tiên cá{/c}
+đẹp nhất vương quốc rồi. Thật bi kịch!
+
+@@ StageMessage/LakeWorldTownZone.msbt|NgCap_obj1122
+{a}Nhà du hành, bộ đồ bạn mặc thật hoàn hảo!
+{a}{a}Nhưng bạn sẽ cần kính bơi hay gì đó đấy...
+
+@@ StageMessage/LakeWorldTownZone.msbt|NgCap_obj574
+{a}Nhà du hành, bộ đồ của bạn thật hoàn hảo!
+{a}{a}Nhưng bạn sẽ cần kính bơi hay gì đấy...
+
+@@ StageMessage/LakeWorldTownZone.msbt|Ok_obj1326
+{a}Được, có thế chứ!
+{a}{a}Giờ bạn là một tay {c}cướp biển{/c} mà bảy biển đều khiếp sợ!
+===
+{a}Tôi trao bạn {i} Mặt trăng năng lượng để giúp mình này.
+Bạn XỨNGGGGG ĐÁNG với nó!
+
+@@ StageMessage/LakeWorldTownZone.msbt|Ok_obj1327
+{a}Yeehaw!
+{a}{a}Bạn là một tay {c}cao bồi {/c}từ đầu đến chân!
+===
+{a}Hãy cầm lấy{i} Mặt trăng năng lượng như huy hiệu!
+Có một cảnh sát trưởng mới rồi.
+
+@@ StageMessage/LakeWorldTownZone.msbt|TalkCommon_obj1122
+{a}Nếu bạn đi đến tận Vương quốc hồ,
+thì bạn nên ăn mặc cho phù hợp!
+===
+{a}Nếu muốn nhìn thấy {i} {c}Đầm tiên cá{/c}
+thiệt gần, thì hãy mặc đồ bơi đi.
+
+@@ StageMessage/LakeWorldTownZone.msbt|TalkCommon_obj574
+{a}Nếu bạn du hành đến tận Vương quốc hồ,
+thì bạn nên ăn mặc hợp với dịp này!
+===
+{a}Để đến được nơi trưng bày {i} {c}Đàm tiên cá{/c} ,
+bạn sẽ cần phải mặc đồ như một tay bơi lội đấy.
+
+@@ StageMessage/LakeWorldTownZone.msbt|Talk_obj191
+{a}Cửa hàng nằm ở tầng trên,{a}{a}
+và có một tầng thượng trên đó nữa.
+===
+{a}Sao mà lên được ư?{a}{a} Cùng cái cách
+bạn đi bất cứ đâu trong nước thôi- bơi!
+
+@@ StageMessage/LakeWorldTownZone.msbt|WaitBalloon2_obj1223
+{a}Cảm giác thật tốt
+khi làm mọi thứ mọc lên.
+
+@@ StageMessage/LakeWorldTownZone.msbt|WaitBalloon_obj823
+{a}Nhóm Chị em phong cách
+đang ghé thăm tầng thượng đấy!
+Tôi hâm mộ quá đi!
+
+@@ StageMessage/LavaWorldCostumeStage.msbt|Talk_obj27
+Chúng tôi đã nấu sôi cái nồi này rồi.
+Thiệt sự phát huy được hương vị đấy.
+===
+Nhưng bạn biết gì không?
+Hơi nóng hơn tí nữa thì tốt hơn. Nhưng
+tôi không thể lấy thêm hơi nóng từ dung nham đó nữa!
+
+@@ StageMessage/LavaWorldHomeStage.msbt|GKBattleStart_obj2591
+{a}Hô hô! {a}Bọn ta đã chất đầy thuyền cái {i} {c}Món hầm tuyệt hảo{/c}
+cho đám cưới của đại ca rồi.
+===
+{a}Nhưng ta phải quay lại núi lửa
+để hốt hết nó đây...
+Sau khi ta đã xử xong ngươi!
+
+@@ StageMessage/LavaWorldHomeStage.msbt|NgCap_obj4951
+Và, này, bộ đồ Đầu bếp đẹp đó.{a}
+Nhưng trên đầu thiếu nón rồi kia.
+
+@@ StageMessage/LavaWorldHomeStage.msbt|TalkCommon_obj6258
+Công thức hầm bị lỗi!{a} Công thức hầm bị lỗi!{a}
+Kẹt vào...{a}chế độ phê bình gay gắt!{a}
+Việc sửa chữa đòi hỏi một {a}{c}thợ cơ khí{/c}!
+
+@@ StageMessage/LavaWorldHomeStage.msbt|Talk_obj2198
+{a}Thích tảng thịt đó không?{a} Chắc chắn rồi.
+Nhưng con chim kia thì không. Chưa.
+Chả biết nó đang đợi cái gì nữa.
+===
+{a}Chừng nào nó mới thấy đây? {a}Con chim
+đó sẽ xử miếng thịt của chúng ta mất.
+Tôi cá được gì cũng cá!
+
+@@ StageMessage/LavaWorldHomeStage.msbt|Talk_obj3729
+Chúng ta cần miếng thịt trên đó để hoàn thành
+{i} {c}Món hầm tuyệt hảo{/c}, nhưng tôi chắc chắn
+con chim điên khùng đó đang nhắm vào nó!
+===
+Nó bị phủ bởi cái gì hả? Muối!
+Đó là cách chúng tôi xử lý thịt
+trước khi thả vào nồi hầm. Càng thêm ngon đó!
+
+@@ StageMessage/LavaWorldHomeStage.msbt|Talk_obj4182
+Hân hoan chào mừng đã đến Núi Volbono,
+ngôi nhà của những hương vị táo bạo nhất nơi nơi!
+===
+Tôi muốn dẫn bạn đi tham quan lắm, nhưng mà, ờ...
+Mọi thứ đang hơi dầu sôi lửa bỏng lúc này.
+
+@@ StageMessage/LavaWorldHomeStage.msbt|Talk_obj4372
+Việc leo núi đã từng dễ như ăn bánh.
+Nhưng con đường dẫn đến nồi hầm
+đã bể vụn thành từng mảnh rồi!
+===
+Giờ KHÔNG còn cách nào hết,
+trừ phi bạn mọc cánh bay thôi...
+Hay là bay ké với loài nào biết bay.
+
+@@ StageMessage/LavaWorldHomeStage.msbt|Talk_obj5157
+{a}Làm sao tôi ra được đây á?{a}
+Phù, ở đây nóng quá đi. Chả nhớ nổi nữa..{a}
+{a}Nhưng mà wow! Xèo xèo luôn ha?
+===
+{a}Mà tôi có tìm thấy {i} Mặt trăng năng lượng nè.
+Cầm lấy đi! Của bạn hết đó!
+
+@@ StageMessage/LavaWorldHomeStage.msbt|Talk_obj5703
+{a}Giữa màu sắc sặc sỡ và mùi thơm lừng,
+nơi này là một niềm vui lớn!
+
+@@ StageMessage/LavaWorldHomeStage.msbt|Talk_obj5783
+Chào mừng! Hãy đến Quảng trưởng Peronza Plaza
+để tham gia Lễ hội nấu ăn của chúng tôi!
+===
+Chúng tôi đã nấu {i} {c}Món hầm tuyệt hảo{/c}
+cho buổi lễ.
+Nhờ có núi lửa, mà nó ngon hơn bao giờ hết!
+
+@@ StageMessage/LavaWorldHomeStage.msbt|WaitBalloon_obj3857
+Hang động kia
+là cách duy nhất để lên đỉnh!
+
+@@ StageMessage/LavaWorldHomeStage.msbt|WaitBalloon_obj4299
+Món hầm ngon đó!
+Chỉ cần thêm xíu cát nữa thôi.
+
+@@ StageMessage/LavaWorldHomeStage.msbt|WaitBalloon_obj4304
+{a}Gia vị của mỗi nền văn hoá
+là điều khiến ẩm thực ngon miệng.
+
+@@ StageMessage/LavaWorldHomeStage.msbt|WaitBalloon_obj4313
+Món hầm của chúng tôi
+kì này dai dai hơn!
+
+@@ StageMessage/LavaWorldHomeStage.msbt|WaitBalloon_obj5415
+Thịt là bí mật
+cho phần lớn vị ngon!
+
+@@ StageMessage/LavaWorldHomeStage.msbt|WaitBalloon_obj5416
+Ta hãy mở một hàng ăn đi!
+Bạn có món hầm. Tôi thì có xu!
+
+@@ StageMessage/LavaWorldIslandZone.msbt|Talk_obj316
+Tôi ở đây là để sửa những chỗ bị nứt ra,
+nhưng xui thật...
+===
+Tôi không thể đi bộ lên đây
+mà không muốn rụng cả giò!
+Phải chi có ai đó làm được.
+
+@@ StageMessage/MoonWorldHomeStage.msbt|Talk_obj915
+{a}Bạn đã đánh bại được {i} Bowser!{a}
+Ý tôi là, lúc nào bạn cũng làm được hết, dẫu vậy... cừ lắm!
+===
+{a}Ồ, và tôi cũng không có lười đâu nha! Tôi có tìm {i} thấy một Mặt trăng năng lượng cho bạn nè!
+
+@@ StageMessage/MoonWorldWeddingRoomZone.msbt|NgCloth_obj258
+{a}A! Bạn có nón bác sĩ nè!
+Tiếc là quần áo không phải bác sĩ rồi.
+
+@@ StageMessage/PeachWorldCastleStage.msbt|WaitBalloon_obj11
+{a}{i} Công chúa Peach gói ghém rồi đi luôn.
+Có thấy công chúa ở đâu không?
+
+@@ StageMessage/PeachWorldHomeStage.msbt|After_obj1718
+{a}A, vương quốc này...
+Mới yên bình và tĩnh lặng làm sao.
+
+@@ StageMessage/PeachWorldHomeStage.msbt|NgAll_obj823
+{a}Giờ thì, không cần phô diễn đâu.
+Cứ cho tôi thấy phong cách xưa cũ,
+rồi tôi mờ của cho!
+
+@@ StageMessage/PeachWorldHomeStage.msbt|Peach_Second3_obj1029
+{a}Nhưng mà...{a}{a}Tớ đã thích hành trình của chúng ta quá,{a}
+Không muốn nó kết thúc chút nào.
+===
+{a}Ý tớ là, {a}vẫn còn nhiều thứ để làm!
+Nhiều nón cần phải gặp!
+===
+{a}Và tớ cá là nếu ta thu thập thêm {i} Mặt trăng năng lượng nữa,
+thì ta sẽ có thể đến đâu đó mới lạ!
+===
+{a}Vậy nên chuyến đi của chúng ta còn DÀI! {a}{a}Hoan hô thêm lần nữa nào!
+
+@@ StageMessage/PeachWorldHomeStage.msbt|Talk_obj1571
+{a}Đây là món ăn khoái khẩu của Yoshi!
+===
+{a}Tôi thấy cậu ấy trong lâu đài hồi này.
+Không biết giờ đâu rồi...
+
+@@ StageMessage/PeachWorldHomeStage.msbt|Talk_obj1700
+{a}Chúng tôi đã đến cùng một người bạn,
+nhưng tôi phải nói là cậu ấy rong rơi thật đó.
+Biến đi đâu mất tiêu rồi.
+===
+{a}Hẳn cậu ấy đang ở đâu đây,
+chắc là chễm chệ trên đầu ai đó!
+
+@@ StageMessage/PeachWorldHomeStage.msbt|WaitBalloon_obj1442
+{a}Lái xe máy
+là một cách hay để ngắm cảnh.
+
+@@ StageMessage/PeachWorldHomeStage.msbt|WaitBalloon_obj1450
+Với đường tưới dạng ống,
+cây cối sẽ phát triển 1.25% hiệu quả hơn.
+
+@@ StageMessage/PeachWorldHomeStage.msbt|WaitBalloon_obj1463
+Mấy cái nấm nhỏ kia
+cũng đàn hồi quá ha.
+
+@@ StageMessage/PeachWorldHomeStage.msbt|WaitBalloon_obj1467
+Sao vương quốc của chúng tôi
+không có thác nước chứ? Đẹp quá đi!
+
+@@ StageMessage/PeachWorldHomeStage.msbt|WaitBalloon_obj1513
+{a}Tôi mới thích du ngoạn làm sao.
+Càng tốt hơn khi được đi cùng bạn thân.
+
+@@ StageMessage/PeachWorldHomeStage.msbt|WaitBalloon_obj1581
+{a}Tôi cá là có thứ gì hay ho lắm
+được chôn quanh đây!
+
+@@ StageMessage/SandWorldHomeStage.msbt|AfterYes_obj6174
+Để xem {c}Hướng dẫn{/c},
+bạn có thể mở {c}menu {/c}với {i} và chọn nó!
+
+@@ StageMessage/SandWorldHomeStage.msbt|After_obj6058
+{a}Dù gì thì, tôi cũng sẽ không rời khỏi
+chỗ này cho đến khi có được đá bào đâu!
+
+@@ StageMessage/SandWorldHomeStage.msbt|Confirm_obj6174
+Chào mừng đến Tostarena!
+Tới đây để ngắm cảnh hả?
+===
+Bạn biết về {c}Hướng dẫn{/c}, rồi phải không?
+
+@@ StageMessage/SandWorldHomeStage.msbt|Explain_obj6847
+Bạn biết về amiibo mà hả?
+===
+Bất kỳ khi nào bạn muốn,
+bạn có thể nhẫn giữ {i} rồi chạm
+một amiibo vào điểm tiếp nhận NFC...
+===
+Rồi sẽ thấy một chuyện hay hay xảy ra!
+
+@@ StageMessage/SandWorldHomeStage.msbt|NgAll_obj3494
+Nhưng nón và quần áo bạn thì
+cần chút màu sắc địa phương đó.
+Nhìn quanh đi. Rồi sẽ có ý tưởng thôi!
+
+@@ StageMessage/SandWorldHomeStage.msbt|NgCloth_obj3494
+Cái nón sombero kia ngầu rồi,
+nhưng phần còn lại của trang phục thì cần
+chút bản sắc địa phương. Hãy điều chỉnh đi.
+
+@@ StageMessage/SandWorldHomeStage.msbt|Sand_Start12_obj4878
+{a}Nhưng sao mà lạnh vậy?{a}
+Tớ cứ tưởng sa mạc thì phải nóng lắm chứ.
+
+@@ StageMessage/SandWorldHomeStage.msbt|Talk_obj1421
+L- l - lạnh quá!
+Mọi thứ tự nhiên l - lạnh cóng cả ra!
+
+@@ StageMessage/SandWorldHomeStage.msbt|Talk_obj1541
+Không,không,không! Những con cừu xinh đẹp của tôi!
+{c}Ba {/c}trong số chúng trốn mất rồi,
+và giờ tôi sẽ không bao giờ tìm lại được chúng nữa!
+
+@@ StageMessage/SandWorldHomeStage.msbt|Talk_obj2039
+{a}Tôi có một khách hàng đang đợi,
+nhưng mà nhìn mớ hỗn độn NÀY.
+Tôi sẽ chẳng đi đâu ngay được. Rừ...
+
+@@ StageMessage/SandWorldHomeStage.msbt|Talk_obj2238
+T- t - tiêu rồi đây!{a}
+Trời đã lạnh đi r - r - rất nhiều!
+===
+G- g - giờ thì Kim tự tháp ngược
+đang bay nữa, gió l - l - lạnh đang tạt ra
+từ cái hố khổng lồ nó để lại!
+
+@@ StageMessage/SandWorldHomeStage.msbt|Talk_obj2434
+Đừng chạm vào thứ đó.
+Có lẽ bạn có thể cưỡi gì băng qua chăng?
+
+@@ StageMessage/SandWorldHomeStage.msbt|Talk_obj2463
+Tôi đã nhìn thấy cặp đôi c- cực điên {i} {i}
+rượt nhau qua phế tích.
+Tôi đ- đoán là họ vẫn còn như vậy ngoài đó.
+
+@@ StageMessage/SandWorldHomeStage.msbt|Talk_obj3504
+Đó là thắng cảnh thu hút khách nhất
+toàn Tostarena: Kim tự tháp ngược!
+===
+Chúng tôi cất giữ một hiện vật nổi tiếng trong đó,
+thứ kho báu gắn kết hai người với nhau,
+ngay cả khi thế giới có đảo lộn!
+===
+Nó được gọi là {i} {c}Nhẫn gắn kết{/c}!
+Một cái tên thật phù hợp nhỉ?
+
+@@ StageMessage/SandWorldHomeStage.msbt|Talk_obj6058
+{a}Hửm? Bạn tìm thấy tôi rồi hả? Nhưng- nhưng mà... LÀM THẾ NÀO?
+Tôi trốn kỹ lắm mà!
+===
+{a}Tôi sẽ cho bạn cái này
+và bạn sẽ giữ bí mật vị trí của tôi nhé!
+
+@@ StageMessage/SandWorldHomeStage.msbt|WaitBalloon_obj3705
+Hãy nhìn đi!
+Nguồn hải sản!
+
+@@ StageMessage/SandWorldHomeStage.msbt|WaitBalloon_obj3878
+Thật hào hứng khi được chơi
+trò may rủi ở nơi khai sinh ra nó!
+
+@@ StageMessage/SandWorldVibrationStage.msbt|Talk_obj18
+Có một phần thưởng trong phòng tiệc này!
+Nhưng để tìm nó...
+Bạn sẽ phải CẢM NHẬN nó.
+===
+Đi lanh quanh. Cảm nhận sự rung động. Để nó dẫn bạn đến... Giải thưởng!
+
+@@ StageMessage/SeaWorldBeachVolleyBallZone.msbt|TalkMessageInfoPoint_obj388
+{a}Nếu quả bóng bay tới nhanh quá,
+cậu có thể ném tớ để đáp lại!
+
+@@ StageMessage/SeaWorldBeachVolleyBallZone.msbt|WaitBalloon_obj351
+Hãy vận hết sức mình
+để tăng cơ hội chiến thắng!
+
+@@ StageMessage/SeaWorldHomeStage.msbt|NgAll_obj1999
+Bạn chẳng mặc đồ phù hợp để thư giãn
+ở khu nghỉ mát gì cả! Không được vào đâu.
+
+@@ StageMessage/SeaWorldHomeStage.msbt|NgCap_obj1999
+A, bộ đồ Khu nghỉ mát đó hoàn hảo
+để thư giãn đó!{a} Nhưng trên đầu thì chả
+thấy thoải mái gì xất. Tạm biệt nhé.
+
+@@ StageMessage/SeaWorldHomeStage.msbt|NgCloth_obj1999
+A, chiếc nón của Khu nghỉ mát đó mang lại
+sự thoải mái hoàn hảo cho đầu bạn!{a}
+Nhưng phần còn lại thì...
+
+@@ StageMessage/SeaWorldHomeStage.msbt|Talk_obj2001
+Tôi đã thử lấy {i} Mặt trăng năng lượng trong đó,
+nhưng rồi, {a}chạy không đủ nhanh
+để vượt qua khỏi mối hiểm nguy!
+
+@@ StageMessage/SeaWorldHomeStage.msbt|WaitBalloon_obj2082
+*thở dài* Phải mà mình có
+vài đoá hoa để tưới và săn sóc...
+
+@@ StageMessage/SeaWorldHomeStage.msbt|WaitBalloon_obj2472
+Có một nhân vật đặc biệt
+đang cắm trại ở trên đỉnh.
+
+@@ StageMessage/SeaWorldHomeStage.msbt|WaitBalloon_obj2525
+Du khách sẽ không ghé thăm Bubblaine
+chừng nào tên quỷ xứ kia vẫn còn quanh quẩn.
+
+@@ StageMessage/SeaWorldLavaZone.msbt|WaitBalloon_obj506
+{a}Thậm chí không bao giờ
+muốn rời đi luôn á.
+
+@@ StageMessage/SeaWorldLighthouseZone.msbt|WaitBalloon_obj326
+Bạn đã leo lên hải đăng ư?
+{a}Ấn tượng ghê nha!
+
+@@ StageMessage/SeaWorldLighthouseZone.msbt|WaitBalloon_obj460
+Để vào trong hải đăng,
+bạn phải đi sâu vô nữa.
+
+@@ StageMessage/SeaWorldUnderGlassZone.msbt|Talk_obj341
+Loài bò sát trên đỉnh hải đăng kia
+cứ nói rằng sẽ bay đến tận đây!{a}
+Tôi nhìn thấy thì mới tin à nha!
+
+@@ StageMessage/SeaWorldVibrationStage.msbt|Talk_obj18
+Kho báu trong căn phòng này
+được giấu cực khéo,
+mắt thường không nhìn thấy đâu!
+===
+Bạn phải cẩn thận cảm nhận mặt đất bên dưới.
+Chúc may mắn nhé, anh bạn.
+
+@@ StageMessage/SkyWorldCastleZone.msbt|GKBattleStart_obj176
+{a}Phải, {a}đám cưới đã gần kề rồi.
+Đại ca {i} đang chuẩn bị
+trong lâu đài kia.
+===
+{a}Nhưng hai ngươi hãy biến đi,
+vì các người chắn chắc CÓC ĐƯỢC MỜI!
+
+@@ StageMessage/SkyWorldCastleZone.msbt|GKBattleStart_obj814
+{a}Hê hê!{a} Đại ca {i} chả giỡn chút nào khi
+bảo hai ngươi lì lợm lắm!
+===
+{a}Nhưng ta có bổn phận với gia đình,
+với toàn bộ {i} {i} {i} {i} Broodals,
+{a}để dốc hết sức xử lý các ngươi!
+
+@@ StageMessage/SkyWorldHomeStage.msbt|Sky_Second2_obj2559
+{a}Nhưng ta có thể đuổi theo bằng {i} Odyssey.{a}{a}
+Chỉ cần ném tớ lên {i} quả địa cầu đi!
+
+@@ StageMessage/SkyWorldHomeStage.msbt|Talk2_obj2565
+{a}Và một {i} Mặt trăng năng lượng
+đã rơi xuống từ trên trời! Hãy cầm lấy đi nè.
+
+@@ StageMessage/SkyWorldHomeStage.msbt|Talk_obj2565
+{a}{i} Lâu đài Bowser...
+Đây là lần đầu tiên đặt chân đến đấy...
+
+@@ StageMessage/SnowWorldHomeStage.msbt|Talk_obj1087
+{a}Lạnh đến mức tôi phải tìm chỗ trú,
+nhưng rồi tôi bị chôn trong tuyết luôn! Brrrr!
+===
+{a}May thay, tôi đã tìm thấy một {i} Mặt trăng năng lượng trong đó!
+Thích nhé!
+
+@@ StageMessage/SnowWorldIcicleZone.msbt|TalkMessageInfoPoint_obj450
+{a}Hờ, Chúng ta có thể băng qua
+chỗ này bằng cách nào đó không?
+
+@@ StageMessage/SnowWorldLobby000Stage.msbt|Talk_obj341
+{a}Đua hả? Không muốn đâu.{a} Mấy tay đua khác
+nghiêm túc quá đi—Không có cửa đâu.
+===
+{a}Nếu mà ai khác muốn đua,
+thì cứ lấy suất của tôi này.{a}
+
+@@ StageMessage/SnowWorldLobby000Stage.msbt|Talk_obj950
+{a}Tìm thấy tôi rồi hả?
+Cứ tưởng tôi trốn kỹ lắm chứ...
+===
+{a}Tôi sẽ tặng bạn cái này.
+Cứ để cho tôi được ở lại đây, nhé?
+
+@@ StageMessage/SnowWorldLobby000Stage.msbt|WaitBalloon_obj677
+{a}{a}Bạn bo cua nhanh hơn
+nếu nảy lên.
+
+@@ StageMessage/SnowWorldTownStage.msbt|AfterDoorSnow3_obj867
+{a}Nếu mà bạn có thể
+dọn {c}một{/c} rào cảng cuối cùng...
+
+@@ StageMessage/SnowWorldTownStage.msbt|GiveAfter_obj1133
+{a}Lạnh hả? Bạn cần
+phải nghiêm túc rèn luyện hơn đi!
+
+@@ StageMessage/SnowWorldTownStage.msbt|TalkMessageInfoPoint_obj1112
+{a}Có bốn rào cản, nhưng mà
+cậu còn {c}hai{/c} cái sót lại!
+
+@@ StageMessage/SnowWorldTownStage.msbt|Talk_obj1105
+{a} {i} {c}Ổ bánh băng giá{/c} đã bị cướp mất rồi, nên tạm thời phần thưởng
+cho cuộc đua là một {i} Đa mặt trăng!
+===
+{a}Nhưng anh bạn thì nhỏ con quá
+để đua với chúng tôi, chàng trai ria mép ạ.
+
+@@ StageMessage/SnowWorldTownStage.msbt|WaitBalloon_obj1084
+{a}{a}Bạn cần một thân hình
+tròn hơn nếu muốn đua đấy!
+
+@@ StageMessage/Special1WorldHomeStage.msbt|Talk_obj468
+{a}Tôi đang tản bộ cực kỳ thư thái thì tự nhiên ra đây luôn!
+===
+{a}Biết gì không? Tôi có tìm thấy
+một {i} Mặt trăng năng lượng trên đường đi nè!
+Của anh bạn hết đó, nhà du hành!
+
+@@ StageMessage/Special1WorldTowerCapThrowerStage.msbt|GKBattleStart_obj7
+{a}Hà, phải nói là...{a} Trong suốt thời gian qua, bọn ta cực kỳ hoàn hảo.
+Làm mọi thứ Bowser muốn.
+===
+{a}Nhưng rồi ngươi phá hỏng hết.
+Giờ chả ai thuê bọn ta nữa.
+Nên biết gì không?{a} Ngươi sẽ phải trả giá- cho TẤT CẢ!
+
+@@ StageMessage/Special1WorldTowerFireBlowerStage.msbt|GKBattleStart_obj7
+{a}Ha! {a}Nhà của bọn ta ổn đấy,
+nhưng ta sẵn sẵn có thuyền cho riêng mình rồi.
+===
+{a}CỦA NGƯỜI ĐÓ! Phải, có thuyền {i} Odyssey
+sẽ vừa với ta lắm đây,
+một khi ta đập ngươi ra bã!
+
+@@ StageMessage/Special2WorldHomeStage.msbt|TalkMessageInfoPoint_obj118
+{a}Ý tớ là, phải rồi,
+chúng ta có gặp
+trục trặc và này kia trên đường...
+
+@@ StageMessage/Special2WorldHomeStage.msbt|WaitBalloon_obj60
+{a}Thật tự hào 
+khi bạn làm thử.
+
+@@ StageMessage/WaterfallWorldHomeStage.msbt|GiveAfter_obj2897
+{a}Một ngày nào đó, có lẽ
+tôi sẽ thử làm người tiền sử...
+
+@@ StageMessage/WaterfallWorldHomeStage.msbt|NgCap_obj2897
+{a}Không một người tiền sử
+có lòng tự trọng nào
+lại đội cái nón đó cả.
+
+@@ StageMessage/WaterfallWorldHomeStage.msbt|Talk_obj1715
+{a}Có nhiều hoá thạch hiếm quanh đây quá đi!
+Tôi muốn nhảy cẫng lên, nhưng... biết đó.
+===
+{a}Ồ! Tôi cũng tìm thấy {i} Mặt trăng năng lượng
+trong quá trình tìm kiếm nữa, nhận lấy này.
+
+@@ StageMessage/WaterfallWorldHomeStage.msbt|WaterFall_Start3_obj3069
+{a}Hẳn là có một tàu bay ở đâu đó quanh đây.
+Để xem chúng ta có tìm được không nào!
+
+@@ LayoutMessage/AocControllerGuidePlayRsv.msbt|AocControllerGuidePlayRsv_Goal
+Tìm chín nhạc sĩ 
+từ khắp thế giới!
+

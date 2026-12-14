@@ -11,13 +11,15 @@ output:
   <out_dir>/SMO-Vietnamese-Switch2-kaiHEN/kaihen/contents/0400000000010000/romfs/...
 """
 import os, sys, shutil
-import fix_vi_text, port_text, build_fonts
+import fix_vi_text, port_text, build_fonts, apply_linebreaks
 from sarc_repack import repack_sarc, files
 
 def main(sw1_msbt, sw1_font, sw2_usen, out):
     fixed = os.path.join(out, '_fixed_msbt')
     print('== 1. tag repair + Vietnamese line breaking')
     fix_vi_text.main(sw1_msbt, f'{sw2_usen}/MessageData', sw1_font, fixed, report=os.path.join(out, 'line_breaks_report.md'))
+    print('== 1b. hand-checked line breaks (vi_linebreaks.txt)')
+    apply_linebreaks.apply(fixed)
 
     print('== 2. Switch 1 / Atmosphère')
     r1 = f'{out}/SMO-Vietnamese-Switch1-Atmosphere/atmosphere/contents/0100000000010000/romfs/LocalizedData/USen'
