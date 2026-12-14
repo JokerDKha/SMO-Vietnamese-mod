@@ -5,3 +5,5 @@ out/
 *.szs
 *.msbt
 *.bffnt
+exefs_mod/build/*.o
+exefs_mod/build/*.elf

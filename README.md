@@ -68,3 +68,19 @@ python build_release.py <thư_mục_msbt_sw1> <FontData_sw1_viet.szs> <romfs_sw2
 ## Lưu ý
 - Đây là mod của người hâm mộ, không liên quan tới Nintendo. Super Mario Odyssey là tài sản của Nintendo.
 - Hãy dùng bản game bạn sở hữu hợp pháp.
+
+## Font hệ thống (bản đồ) – Switch 2 Edition
+
+Bản Switch 2 Edition vẽ một số chữ (màn hình bản đồ…) bằng font có sẵn trong máy, qua
+`nn::pl::GetBuiltInFontData`; font này không có chữ tiếng Việt. Gói kaiHEN kèm module
+`exefs/subsdk9` (mã nguồn trong `exefs_mod/`):
+
+- Khi game khởi động, module đổi con trỏ GOT của `GetBuiltInFontData` trong `main` sang hàm của nó,
+  không sửa code game.
+- Font Standard được thay bằng `SMO_VI_Scalable.ttf` (M PLUS 1, độ đậm 500, giấy phép SIL OFL 1.1,
+  xem `OFL-MPLUS1.txt`); font Standard gốc được đặt vào ô dự phòng cuối cùng.
+- Chỉ áp dụng cho `main` có build id `dfc5bb2d13bddab19e37f703dc40dff8`. Với phiên bản khác,
+  module tự kiểm tra và không làm gì cả.
+
+Dựng lại: `sh exefs_mod/build.sh` (cần clang, ld.lld, python3 + lz4 + pyelftools).
+Kiểm tra trong giả lập: `exefs_mod/test/emu_test.py` (cần unicorn và file `main` của bạn).

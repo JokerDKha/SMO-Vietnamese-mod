@@ -36,6 +36,14 @@ def main(sw1_msbt, sw1_font, sw2_usen, out):
     os.makedirs(f'{r2}/LayoutData', exist_ok=True)
     port_text.main(fixed, f'{sw2_usen}/MessageData', f'{r2}/MessageData')
     build_fonts.main(sw1_font, f'{sw2_usen}/LayoutData/FontData.szs', f'{r2}/MessageData', f'{r2}/LayoutData/FontData.szs')
+    # system-font hook for the map and other text drawn with the console's built-in font
+    mod = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'exefs_mod')
+    if os.path.exists(f'{mod}/build/subsdk9'):
+        ex = f'{out}/SMO-Vietnamese-Switch2-kaiHEN/kaihen/contents/0400000000010000/exefs'
+        os.makedirs(ex, exist_ok=True)
+        shutil.copy(f'{mod}/build/subsdk9', f'{ex}/subsdk9')
+        shutil.copy(f'{mod}/OFL-MPLUS1.txt', f'{out}/SMO-Vietnamese-Switch2-kaiHEN/OFL-MPLUS1.txt')
+        print('  exefs/subsdk9 (system font hook) added')
 
     shutil.rmtree(fixed)
     for name in ['SMO-Vietnamese-Switch1-Atmosphere', 'SMO-Vietnamese-Switch2-kaiHEN']:
